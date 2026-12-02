@@ -1,0 +1,2 @@
+0.5.0, 255 bins (returned 6 Nov): within_pySCENIC=0.4509 within_RustScenic=0.3329 between=0.3294 fidelity=0.7305 TFs=256/256
+0.7.0, exact bins (rerun 29 Nov): within_pySCENIC=0.4509 within_RustScenic=0.4092 between=0.4240 fidelity=0.9404 TFs=256/256

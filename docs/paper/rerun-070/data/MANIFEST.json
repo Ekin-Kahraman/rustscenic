@@ -1,0 +1,285 @@
+{
+ "send_back_sha256": "875ea90036ae8020d038d907275552e0886b560e46b20be06007e45979b58542",
+ "files": [
+  {
+   "path": "bmmc-signed-folds-070.csv",
+   "bytes": 2626,
+   "sha256": "74f502be4cff1d12752fd9da9647f2ed1ad45b35d61c78a0b00b21983aec0fe8"
+  },
+  {
+   "path": "bmmc-utility-folds-070.csv",
+   "bytes": 45935,
+   "sha256": "7af980fc089475319f772b7beb11294cd2bb141cfaa72af4c41ebf251cbb1a6c"
+  },
+  {
+   "path": "erythroid-replay-summary-070.json",
+   "bytes": 362,
+   "sha256": "3608028ee7c686f51139b1500051d72418460f2197f9e2b4baec4650a5430dab"
+  },
+  {
+   "path": "erythroid-rna-summary-070.csv",
+   "bytes": 7179,
+   "sha256": "a80e7f7ec3634e588be790bd12566a9dd584dd2646321113adb53484f16b6fdf"
+  },
+  {
+   "path": "gata1-proseq-070.csv",
+   "bytes": 3951,
+   "sha256": "9cd6800a603b97afc299d962826de60e931210069675120df3a3957c8a5f4d96"
+  },
+  {
+   "path": "k562-holdout-macro-metrics-070.csv",
+   "bytes": 9294,
+   "sha256": "17cd418e8a953316f0cf71fca724c759fa1c46bdaec93c7a2cb1afd08b1b1e26"
+  },
+  {
+   "path": "k562-holdout-paired-differences-070.csv",
+   "bytes": 8204,
+   "sha256": "7c75bd7efba3d06b49a8ff1b862b5c201667635efc212f1fb06667f7dcec3492"
+  },
+  {
+   "path": "kang-folds-070.csv",
+   "bytes": 81479,
+   "sha256": "f4f360bb0d83eda3ec93794f3797900889fd2e6215146d442a7b3130c6c7f84d"
+  },
+  {
+   "path": "kang-summary-070.json",
+   "bytes": 7862,
+   "sha256": "5f24d3110da22956837ab5e5adf6da5fefaac528104c7483961e2f6560aa084c"
+  },
+  {
+   "path": "release-panel-width-comparison-070.json",
+   "bytes": 966,
+   "sha256": "86f2b91bab0c3f8cecc4f218d0c654b581cad4405d20a28fae4b5a6161e6d399"
+  },
+  {
+   "path": "replogle-coverage-and-budget-070.txt",
+   "bytes": 12449,
+   "sha256": "a0ef37458b97d316dcabaf85a3be79dab861455fa843d13c8aef6f9411ef614c"
+  },
+  {
+   "path": "replogle-evaluate-fits-070.csv",
+   "bytes": 1041,
+   "sha256": "652f3279ba36a7bf474baa0ab4668b470c39b49174408b4764157c24781b10bd"
+  },
+  {
+   "path": "replogle-label-diagnosis-summary-070.csv",
+   "bytes": 1946,
+   "sha256": "1a81c8850979e08a465426da2852e3977711acd3922eb9b572b53a77b7b74664"
+  },
+  {
+   "path": "replogle-macro-metrics-070.csv",
+   "bytes": 18295,
+   "sha256": "2acad1d2d393872c626aff50d17437ea7ea80c7fbfc60d2851c092e5f20312c0"
+  },
+  {
+   "path": "replogle-paired-differences-070.csv",
+   "bytes": 28964,
+   "sha256": "ac2665fcd119b5fe391b7b1e61094e526637ffe72ae45aab40ddfd440fb527b5"
+  },
+  {
+   "path": "rna-reference-coverage-070.csv",
+   "bytes": 2528,
+   "sha256": "ad2779c8a0b227fc4951510da272b747d21983d387ffc04a944cbda005fb3edb"
+  },
+  {
+   "path": "rna-reference-pearson-intervals-070.csv",
+   "bytes": 515,
+   "sha256": "96e88858b7590e4f5403b9cd57580ddbbdbe6e78f6b88766b4341750185b6115"
+  },
+  {
+   "path": "rna-reference-recovery-per-seed-070.csv",
+   "bytes": 14657,
+   "sha256": "7cb8a7a8449486b2b5c84854210e8f79321e1d662dd92754b6cb7d39f4a64236"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/ap-differences.csv",
+   "bytes": 8761,
+   "sha256": "93cc9fb80583602b6030d84001caeff09efa23c648c043ac9246d75b873371ab"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/cost-per-run.csv",
+   "bytes": 5925,
+   "sha256": "83048f75394e7e80cd070592af17b03eee6164d99d20f0261f21af4b1da4e41a"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/cost.csv",
+   "bytes": 1500,
+   "sha256": "a812d1012bb35a0f959e600193172625c9b5a6bf6fe31cffec96e0704caf6a28"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/fidelity.csv",
+   "bytes": 825,
+   "sha256": "09f25048bc8a3e99c2e20a410a931976331aac5ca942e2a1248c268c3386e2f8"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/recovery-per-seed.csv",
+   "bytes": 20868,
+   "sha256": "284621ae02423528e86c5bdda0f5831ec4442174df5a1846ac36de844b63b996"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/recovery.csv",
+   "bytes": 6608,
+   "sha256": "fbefbdea516a74e3869a25257bc9cec6517d7b584a0f4f4a95f8d2679e9c1813"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation/stability.csv",
+   "bytes": 1341,
+   "sha256": "878594d48ad08ae811e88a4dfaacfe2d7c2b22c4a51f5c7853288a05a82f1038"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation-regulons/regulon-counts-per-seed.csv",
+   "bytes": 1771,
+   "sha256": "e2635363fc4a0be519cc5dfcca0af442ab23b1d4f1acc6d4bc20621e4c5cee2e"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation-regulons/regulon-counts.csv",
+   "bytes": 1027,
+   "sha256": "571b58b993a297e3b7ba5278d7af3ab0810662eab4cd97e0bc0b13c32bbb7405"
+  },
+  {
+   "path": "stopping-rule/beeline-confirmation-regulons/regulon-stability.csv",
+   "bytes": 2086,
+   "sha256": "5ac5fbced19be49f8cac9cdd7e62cd4eff4045728b0728a0d71a45d312f2f7fb"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/ap-differences.csv",
+   "bytes": 2887,
+   "sha256": "129f1bce7fe081702708dda7ab014f8f23724e52fc77ef7baa624a364f7f3be4"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/cost-per-run.csv",
+   "bytes": 4518,
+   "sha256": "ce3388e252b54483cf64e81139bdb336406e8eefd82a93f0a91d266747697e7d"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/cost.csv",
+   "bytes": 1082,
+   "sha256": "9327a8e9624a2088d73f41b9295337432b8bd8f94c92e2961c9ce8e41deb7866"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/fidelity.csv",
+   "bytes": 623,
+   "sha256": "76540885fd8a35046ec20d807bb847cd2ef74706fdd71456719d81ffbf889782"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/recovery-per-seed.csv",
+   "bytes": 6911,
+   "sha256": "0c1f6d902ba49e60666d22ac50cae15e18cb49c732558ba1fdd51ee42204ce74"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/recovery.csv",
+   "bytes": 2227,
+   "sha256": "2b3928dccc2652c76f944cb70e662abc5fe8ce8867fa9731b4637c7da65e4867"
+  },
+  {
+   "path": "stopping-rule/beeline-dev/stability.csv",
+   "bytes": 991,
+   "sha256": "48620ebc823c345aef26bfbf45d130edd98805e8d0812072160dd3888e46a6cf"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/ap-differences.csv",
+   "bytes": 1426,
+   "sha256": "55c15da0c18d0f42546e508131de515240e5856e7f0cd31735fea7b4c871f0d2"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/cost-per-run.csv",
+   "bytes": 5529,
+   "sha256": "fbae863eb6a5ffa83227f7dc33fc372a171bb6dc7d1ed6be230417651d82c42d"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/cost.csv",
+   "bytes": 1152,
+   "sha256": "fee7b4ff9d4c0f9bafbd8fcec9d7063f53ee1567943c9cd1fdf83b306f10e6e3"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/fidelity.csv",
+   "bytes": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/recovery-per-seed.csv",
+   "bytes": 8519,
+   "sha256": "3b62ebe8919db4e337201c860e673544b1392ee92afb409e3ce6ec8dce93d284"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/recovery.csv",
+   "bytes": 2678,
+   "sha256": "05f23f0655232f866db467cb7a5003d130a0374ec7dc42b4792c288825a3f9f0"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-dose/stability.csv",
+   "bytes": 1230,
+   "sha256": "1a8ad5071ed28994056c5f315563d99dddc45f91e89aa72408a6b7694caedbd2"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-regulons/regulon-counts-per-seed.csv",
+   "bytes": 1288,
+   "sha256": "bda9649e6f45e64facf567dabc9ea4b5bdf53ca7e04770e8665d61b072685de8"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-regulons/regulon-counts.csv",
+   "bytes": 756,
+   "sha256": "a126bb7159da0ee8078cbd7b259596007e434c77c356968e8e58abf0e063adfc"
+  },
+  {
+   "path": "stopping-rule/beeline-dev-regulons/regulon-stability.csv",
+   "bytes": 1565,
+   "sha256": "b26234b8ce1cd88364d424416bed7b69850bcb4c40d6ef62a0b87d35270aeda1"
+  },
+  {
+   "path": "stopping-rule/bmmc/bmmc-full-777-lineage.csv",
+   "bytes": 6614,
+   "sha256": "b499eaf8b7f0d3c74c97507fe27491f762c5d502c01fa471959ce85833221833"
+  },
+  {
+   "path": "stopping-rule/bmmc/bmmc-p5000-c5000-lineage-presence.csv",
+   "bytes": 1370,
+   "sha256": "87652f1cb716ea8513c677f2b5a857235b1cebb2d56969ab15df80fd4be603d0"
+  },
+  {
+   "path": "stopping-rule/bmmc/bmmc-p5000-c5000-stability.csv",
+   "bytes": 386,
+   "sha256": "ae0ae03b95315bf01e4a104c4f35c06cfea2057dae63ef0d2534de21b7968c24"
+  },
+  {
+   "path": "stopping-rule/bmmc/bmmc-p5000-c5000-stopping-lineage.csv",
+   "bytes": 6370,
+   "sha256": "222fc247bc5b3604f9fdebacd28dcdc9f2cfa52aefd779bdda94ac1fb6c4bf0f"
+  },
+  {
+   "path": "stopping-rule/bmmc/bmmc-panel5000-777-lineage.csv",
+   "bytes": 6454,
+   "sha256": "7d493d669ef84c6845c076c91bff9e2f7598a997275d84e99e23161ed4177270"
+  },
+  {
+   "path": "stopping-rule/derived.txt",
+   "bytes": 9118,
+   "sha256": "b17f2a8ca8c65f600b77987adc3443e09ce36ddf2069f5c39557bb66e604e319"
+  },
+  {
+   "path": "stopping-rule/pooled-ap-differences.csv",
+   "bytes": 489,
+   "sha256": "24eeae02ece5c06d8bbb847e7ebbe7fb8942ee8519e3a7e7305f414c4b04dea1"
+  },
+  {
+   "path": "workflow-runs-070.csv",
+   "bytes": 2925,
+   "sha256": "65a4f6cb11cd66ab8c7fe111142f101a0b4db780639b05c18b7fd95295a1a0f0"
+  },
+  {
+   "path": "workflow-stage-timings-070.csv",
+   "bytes": 8423,
+   "sha256": "f05ff87d48f4732aa8919d62f02c312a531993c45a7075f1c1e38c10c156ae34"
+  },
+  {
+   "path": "workflow_fidelity.out",
+   "bytes": 250,
+   "sha256": "ed20ed1a32598db08161775773dafe04f11cb196a93bb7e25426b8df5930108b"
+  },
+  {
+   "path": "workflow_fidelity_100k.out",
+   "bytes": 250,
+   "sha256": "e94597fccf668a94b9edbf4cfa46e69102b888d0e0b399e6b5682e3d60916aa1"
+  }
+ ]
+}

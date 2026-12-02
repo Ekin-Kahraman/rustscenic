@@ -12,7 +12,7 @@ runtime, memory use and biological checks.
 | Signal | Evidence |
 | --- | --- |
 | Published package | [v0.7.0 on GitHub](https://github.com/Ekin-Kahraman/rustscenic/releases/tag/v0.7.0) and [PyPI](https://pypi.org/project/rustscenic/0.7.0/). |
-| Biological confirmation | Separate activity directions closed the mean external macro-F1 gap: **0.7123 vs 0.7113** for SCENIC+ networks on 12,315 cells from eight donors. Reused-cohort confirmation; [full results and the remaining recall gap](https://github.com/Ekin-Kahraman/rustscenic/blob/v0.6.0/docs/paper/RESULTS.md). |
+| Biological confirmation | With v0.7.0 networks, separate activity directions came within 0.013 of SCENIC+ networks on mean external macro-F1 (**0.698 vs 0.711**, 12,315 cells from eight donors); with the earlier 255-bin networks they matched it (**0.7123 vs 0.7113**). Reused-cohort confirmation; [0.7.0 results](https://github.com/Ekin-Kahraman/rustscenic/blob/main/docs/paper/rerun-070/README.md) and [earlier results](https://github.com/Ekin-Kahraman/rustscenic/blob/v0.6.0/docs/paper/RESULTS.md). |
 | Controlled benchmark path | `validation/head_to_head/head_to_head_summary.json` records machine, seed, Python versions, runtime, peak RSS and output signatures. |
 | Lab validation | Huang Lab collaborator artefacts include Kamath dopaminergic neurons and 10x human brain GEM-X multiome runs. |
 | Multi-stage real-data run | Human brain GEM-X `v0.4.6` artefact completed GRN, regulons, cisTarget, enhancer links and eRegulons on 8,215 post-QC cells and 123,089 peaks. |

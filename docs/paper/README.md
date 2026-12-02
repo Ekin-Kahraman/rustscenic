@@ -1,6 +1,6 @@
 # RustScenic paper evidence
 
-Paper evidence directory, updated 22 November 2026.
+Paper evidence directory, updated 2 December 2026.
 
 **Positioning:** a scalable Rust implementation of core SCENIC-style analysis
 stages, with measured workflow gains and an explicit biological trade-off.
@@ -22,15 +22,24 @@ stages, with measured workflow gains and an explicit biological trade-off.
   Figure 3 (`stopping-rule-minerva/make_figure.py`).
 - [Post hoc checks](post-hoc-checks/README.md): checks added after an internal
   review of the preprint draft: atlas-scale fidelity of the benchmarked 0.5
-  engine, tree-count correlations and regulon concordance between stopping rules.
-- [Verified results](RESULTS.md): complete performance and biological tables.
+  engine, tree-count correlations, regulon concordance between stopping rules,
+  the shares of genes stopping at 25 or reaching 500 trees, memory-log hashes and
+  feature-panel sparsity.
+- [RustScenic 0.7.0 rerun](rerun-070/README.md): the 29 November 2026 HPC refits
+  with the released defaults (30 of 49 jobs), their scoring against the published
+  values and the data behind the 0.7.0 tables and Figures 1, 2, 4 and 5.
+- [Dependency checks](dependency-checks/README.md): fresh dependency resolution
+  for RustScenic 0.7.0, pySCENIC 0.12.1 and SCENIC+, and SCENIC+ tree counts.
+- [Verified results](RESULTS.md): complete performance and biological tables for
+  the version 0.5.0 runs.
 - [Methods and captions](METHODS.md): comparison scope, endpoint history and figures.
 - [Audited researcher workflow](../../site_docs/validated-workflow.md): local
   one-command RNA and paired recipes, corrected scoring and regulator coverage.
 - [Biological case study](case-study/README.md): donor-level lineage activity,
   random-target controls and the filtering stage excluding three regulators.
-- [Directional activity diagnostic](../../validation/f1_gap/README.md): closes
-  the average F1 gap on reused cohorts by retaining both activity channels;
+- [Directional activity diagnostic](../../validation/f1_gap/README.md): closed
+  the average F1 gap on reused cohorts with the 255-bin networks, and narrows it
+  with the 0.7.0 networks, by retaining both activity channels;
   includes local cost measurements and an explicit researcher-facing option.
 - [Independent directional confirmation](evidence/directional/AUDIT.txt): verified
   external F1, remaining recall differences and atlas scoring/storage costs.

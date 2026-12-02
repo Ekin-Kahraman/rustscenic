@@ -1,0 +1,9 @@
+  × No solution found when resolving dependencies:
+  ╰─▶ Because only pycistarget==1.2.0 is available and pycistarget==1.2.0
+      depends on pyranges>=0.1.2,<0.2, we can conclude that all versions of
+      pycistarget depend on pyranges>=0.1.2,<0.2.
+      And because scenicplus==1.0a2 depends on pycistarget and
+      pyranges==0.0.111, we can conclude that scenicplus==1.0a2 cannot be
+      used.
+      And because only scenicplus==1.0a2 is available and you require
+      scenicplus, we can conclude that your requirements are unsatisfiable.

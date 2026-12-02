@@ -1,0 +1,136 @@
+== confirmation: RustScenic current -> original; fidelity current / original
+  hHep: trees 33.1 -> 207.6; overlap 0.251 -> 0.516; fidelity 0.987 / 0.990; arboreto trees 32.7 -> 208.6
+  mHSC-E: trees 38.9 -> 230.4; overlap 0.291 -> 0.554; fidelity 0.963 / 0.976; arboreto trees 38.5 -> 230.2
+  mHSC-GM: trees 28.6 -> 185.1; overlap 0.341 -> 0.607; fidelity 0.964 / 0.982; arboreto trees 28.5 -> 185.7
+  mHSC-L: trees 27.1 -> 160.4; overlap 0.420 -> 0.658; fidelity 0.945 / 0.992; arboreto trees 27.1 -> 160.4
+  tree ratio
+         RustScenic  arboreto
+dataset                      
+hHep          6.277     6.371
+mHSC-E        5.930     5.976
+mHSC-GM       6.464     6.512
+mHSC-L        5.920     5.917
+  tree ratio range both tools: 5.92 to 6.51
+  stability ratio
+         RustScenic  arboreto
+dataset                      
+hHep          2.057     2.034
+mHSC-E        1.907     1.873
+mHSC-GM       1.780     1.703
+mHSC-L        1.566     1.423
+  mean stability ratio RustScenic 1.828; arboreto 1.758; arboreto range 1.42 to 2.03
+  fidelity range both rules: 0.945 to 0.992
+  trees current both tools 27.1 to 38.9; original 160.4 to 230.4
+== development: RustScenic current -> original; fidelity current / original
+  hESC: trees 33.7 -> 230.2; overlap 0.282 -> 0.564; fidelity 0.990 / 0.989; arboreto trees 33.4 -> 232.0
+  mDC: trees 29.4 -> 226.4; overlap 0.304 -> 0.566; fidelity 0.980 / 0.985; arboreto trees 29.4 -> 226.9
+  mESC: trees 33.6 -> 267.1; overlap 0.247 -> 0.524; fidelity 0.989 / 0.989; arboreto trees 34.9 -> 267.0
+  tree ratio
+         RustScenic  arboreto
+dataset                      
+hESC          6.834     6.947
+mDC           7.701     7.719
+mESC          7.958     7.643
+  tree ratio range both tools: 6.83 to 7.96
+  stability ratio
+         RustScenic  arboreto
+dataset                      
+hESC          1.996     1.986
+mDC           1.859     1.858
+mESC          2.126     2.123
+  mean stability ratio RustScenic 1.994; arboreto 1.989; arboreto range 1.86 to 2.12
+  fidelity range both rules: 0.980 to 0.990
+  trees current both tools 29.4 to 34.9; original 226.4 to 267.1
+== confirmation primary (cell-type ChIP-seq) RustScenic original minus current
+  hHep HepG2-ChIP-seq: +0.0050 (-0.0070 to +0.0167)
+  mHSC-E mHSC-ChIP-seq: +0.0092 (-0.0044 to +0.0206)
+  mHSC-GM mHSC-ChIP-seq: -0.0003 (-0.0126 to +0.0098)
+  mHSC-L mHSC-ChIP-seq: -0.0001 (-0.0075 to +0.0059)
+  mHSC mean +0.0029
+  AP/prevalence on primary refs, all arms incl. Pearson: 0.971 to 1.071
+  AP/prevalence on primary refs, GRN arms only: 0.980 to 1.071
+== confirmation secondary references
+  RustScenic: original > current in 8 of 8; interval excludes zero (above) in 7 of 8
+    hHep Non-specific-ChIP-seq: +0.0004 (-0.0006 to +0.0019)
+    hHep STRING: +0.0048 (+0.0035 to +0.0065)
+    mHSC-E Non-Specific-ChIP-seq: +0.0100 (+0.0036 to +0.0193)
+    mHSC-E STRING: +0.0149 (+0.0070 to +0.0264)
+    mHSC-GM Non-Specific-ChIP-seq: +0.0122 (+0.0042 to +0.0260)
+    mHSC-GM STRING: +0.0242 (+0.0098 to +0.0436)
+    mHSC-L Non-Specific-ChIP-seq: +0.0113 (+0.0016 to +0.0304)
+    mHSC-L STRING: +0.0559 (+0.0037 to +0.1228)
+  arboreto: original > current in 8 of 8; interval excludes zero (above) in 7 of 8
+    hHep Non-specific-ChIP-seq: +0.0005 (-0.0006 to +0.0019)
+    hHep STRING: +0.0057 (+0.0039 to +0.0085)
+    mHSC-E Non-Specific-ChIP-seq: +0.0097 (+0.0033 to +0.0182)
+    mHSC-E STRING: +0.0142 (+0.0065 to +0.0250)
+    mHSC-GM Non-Specific-ChIP-seq: +0.0131 (+0.0036 to +0.0263)
+    mHSC-GM STRING: +0.0204 (+0.0015 to +0.0389)
+    mHSC-L Non-Specific-ChIP-seq: +0.0140 (+0.0027 to +0.0321)
+    mHSC-L STRING: +0.0636 (+0.0022 to +0.1323)
+  RustScenic current vs Pearson: below 8, above 0 of 8; interval entirely below zero: [('hHep', 'STRING'), ('mHSC-GM', 'Non-Specific-ChIP-seq'), ('mHSC-GM', 'STRING')]
+  RustScenic original vs Pearson: below 4, above 4 of 8; interval entirely below zero: [('mHSC-GM', 'STRING')]
+== all 16 BEELINE references: Pearson matched or beat both GRN tools
+  current: Pearson >= both on 13 of 16; exceptions [('hHep', 'HepG2-ChIP-seq'), ('mHSC-GM', 'mHSC-ChIP-seq'), ('mHSC-L', 'mHSC-ChIP-seq')]
+    exception hHep HepG2-ChIP-seq: RustScenic-Pearson +0.0132 (-0.0202 to +0.0413); arboreto 0.3700 vs Pearson 0.3566
+    exception mHSC-GM mHSC-ChIP-seq: RustScenic-Pearson +0.0142 (-0.0161 to +0.0384); arboreto 0.5714 vs Pearson 0.5593
+    exception mHSC-L mHSC-ChIP-seq: RustScenic-Pearson +0.0149 (+0.0017 to +0.0309); arboreto 0.4862 vs Pearson 0.4663
+  original: Pearson >= both on 6 of 16; exceptions [('hHep', 'HepG2-ChIP-seq'), ('hHep', 'Non-specific-ChIP-seq'), ('hHep', 'STRING'), ('mDC', 'mDC-ChIP-seq'), ('mESC', 'mESC-lofgof'), ('mHSC-E', 'Non-Specific-ChIP-seq'), ('mHSC-E', 'STRING'), ('mHSC-GM', 'mHSC-ChIP-seq'), ('mHSC-L', 'Non-Specific-ChIP-seq'), ('mHSC-L', 'mHSC-ChIP-seq')]
+== development: RustScenic minus Pearson
+  current hESC hESC-ChIP-seq: -0.0081 (-0.0237 to +0.0063)
+  current mDC mDC-ChIP-seq: -0.0057 (-0.0243 to +0.0047)
+  current mESC mESC-ChIP-seq: -0.0133 (-0.0361 to +0.0076)
+  current mESC mESC-lofgof: -0.0135 (-0.0365 to +0.0048)
+  original hESC hESC-ChIP-seq: -0.0116 (-0.0278 to +0.0019)
+  original mDC mDC-ChIP-seq: -0.0002 (-0.0151 to +0.0143)
+  original mESC mESC-ChIP-seq: -0.0038 (-0.0234 to +0.0148)
+  original mESC mESC-lofgof: +0.0011 (-0.0169 to +0.0164)
+== fixed budgets (development)
+  seconds
+arm      native_cross  native_same  native_trees100  native_trees250  native_trees500
+dataset                                                                              
+hESC             0.83         5.59             2.39             5.89            11.71
+mDC              0.28         2.05             0.88             2.17             4.35
+mESC             0.99         7.70             2.81             6.96            13.74
+  overlap
+arm      native_cross  native_same  native_trees100  native_trees250  native_trees500
+dataset                                                                              
+hESC           0.2825       0.5638           0.4720           0.6111           0.6732
+mDC            0.3044       0.5659           0.5082           0.6238           0.6635
+mESC           0.2465       0.5241           0.4276           0.5529           0.6085
+  overlap 250/500 range 0.553 to 0.673; original 0.524 to 0.566
+  cost ratio 250/original 0.90 to 1.06; 500/original 1.78 to 2.13
+  fixed budget (both 250 and 500) below original rule on 3 of 4 references: [('mDC', 'mDC-ChIP-seq'), ('mESC', 'mESC-ChIP-seq'), ('mESC', 'mESC-lofgof')]
+  AP
+arm                    native_cross  native_same  native_trees100  native_trees250  native_trees500  pearson
+dataset reference                                                                                           
+hESC    hESC-ChIP-seq        0.1485       0.1450           0.1488           0.1470           0.1463   0.1566
+mDC     mDC-ChIP-seq         0.0486       0.0541           0.0510           0.0519           0.0518   0.0543
+mESC    mESC-ChIP-seq        0.2962       0.3058           0.2972           0.2981           0.2988   0.3096
+        mESC-lofgof          0.1367       0.1513           0.1428           0.1453           0.1457   0.1502
+== regulon stability (RustScenic within-seed, current -> original)
+  development regulon_identity_jaccard: current 0.395 to 0.630; original 0.493 to 0.788; rose in 3 of 3
+    hESC 0.395 -> 0.493; mDC 0.630 -> 0.788; mESC 0.477 -> 0.630
+    arboreto: hESC 0.373 -> 0.511; mDC 0.530 -> 0.762; mESC 0.516 -> 0.641
+  development target_jaccard_shared: current 0.233 to 0.286; original 0.413 to 0.503; rose in 3 of 3
+    hESC 0.263 -> 0.448; mDC 0.286 -> 0.503; mESC 0.233 -> 0.413
+    arboreto: hESC 0.292 -> 0.446; mDC 0.272 -> 0.530; mESC 0.228 -> 0.434
+  regulon counts
+arm      native_cross  native_same  reference_cross  reference_same
+dataset                                                            
+hESC            93.67       105.00            90.00          106.00
+mDC             44.00        53.33            42.33           51.67
+mESC           176.00       204.00           181.33          196.33
+  confirmation regulon_identity_jaccard: current 0.423 to 0.679; original 0.522 to 0.780; rose in 4 of 4
+    hHep 0.423 -> 0.522; mHSC-E 0.572 -> 0.661; mHSC-GM 0.647 -> 0.771; mHSC-L 0.679 -> 0.780
+    arboreto: hHep 0.477 -> 0.522; mHSC-E 0.613 -> 0.674; mHSC-GM 0.630 -> 0.759; mHSC-L 0.774 -> 0.774
+  confirmation target_jaccard_shared: current 0.249 to 0.397; original 0.379 to 0.619; rose in 4 of 4
+    hHep 0.249 -> 0.379; mHSC-E 0.249 -> 0.447; mHSC-GM 0.370 -> 0.619; mHSC-L 0.397 -> 0.588
+    arboreto: hHep 0.224 -> 0.385; mHSC-E 0.256 -> 0.474; mHSC-GM 0.390 -> 0.616; mHSC-L 0.401 -> 0.611
+  regulon counts
+arm      native_cross  native_same  reference_cross  reference_same
+dataset                                                            
+hHep           101.00       109.33           105.67          107.67
+mHSC-E          64.33        73.33            66.67           72.00
+mHSC-GM         46.67        46.33            44.00           46.00
+mHSC-L          36.00        37.67            36.67           36.33

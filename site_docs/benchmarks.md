@@ -9,17 +9,27 @@ stated workloads; they are not universal guarantees.
 | Comparison | Real cells | Faster | Lower measured peak PSS |
 | --- | ---: | ---: | ---: |
 | Configured paired workflow vs SCENIC+ | 817,740 | **14.4×** | **57.1%** |
-| Configured RNA workflow vs pySCENIC | 1,306,127 | **3.98×** | **96.6%** |
+| Configured RNA workflow vs pySCENIC | 1,306,127 | **3.85×** | **96.5%** |
 
 Three matched seeds and 16 CPUs. Selected panels: RNA 3,000 genes; paired
 5,000 genes and 20,000 regions; 256 TFs. Loading prepared inputs through
-export is timed; raw-data preparation is excluded. v0.5.0 plus the archived
-workflow adapter was measured. Linking, pruning and assembly differ between
+export is timed; raw-data preparation is excluded. The paired workflow was
+measured with v0.5.0 and the RNA workflow with v0.7.0, both through the archived
+workflow adapter. pySCENIC was not rerun and the v0.7.0 runs used different
+nodes, so the RNA figures are matched-hardware estimates (measured medians 47.1
+vs 168.4 minutes). Linking, pruning and assembly differ between
 methods, so these figures describe configured workflows and different outputs.
 
-The directional confirmation closed the average external macro-F1 gap
-(0.7123 vs 0.7113 at 20k network-training cells; 12,315 evaluation cells,
-eight donors). Recall remained 1.5 percentage points lower. Scoring the
+On one 16 GB, ten-core laptop, v0.7.0 network inference for all 1,306,127 atlas
+cells and the same 3,000-gene panel took 1.5 hours with 4.7 GB maximum resident
+memory (one run). Memory grows with the panel's non-zero values, so denser
+panels need more.
+[Laptop timings](https://github.com/Ekin-Kahraman/rustscenic/blob/main/docs/paper/stopping-rule-minerva/diagnosis/release-timings.csv)
+
+With v0.7.0 networks, separate activity directions came within 0.013 of
+SCENIC+ networks on average external macro-F1 (0.698 vs 0.711 at 20k
+network-training cells; 12,315 evaluation cells, eight donors); with the
+earlier 255-bin networks they matched it (0.7123 vs 0.7113). Scoring the
 817,740-cell atlas added 2.62% time and 4.52% peak PSS by median paired ratio.
 The new option was not a fresh full-workflow benchmark.
 

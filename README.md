@@ -52,11 +52,17 @@
   <a href="https://doi.org/10.5281/zenodo.20246040">Cite the software</a>
 </p>
 
-- **14.4× faster, 57% lower measured peak memory than SCENIC+** on
-  **817,740 paired RNA+ATAC cells** in our configured workflow benchmark.
-- **4× faster, 96.6% lower measured peak memory than pySCENIC** on
-  **1.3 million real RNA cells**. Three seeds, 16 CPUs, selected feature panels;
+- **1.3 million cells on a 16 GB laptop:** network inference for all 1,306,127
+  atlas cells on a 3,000-gene panel took **1.5 hours and 4.7 GB of memory**.
+- **RNA workflow on 1.3 million cells in 47 minutes and 4.7 GB**, against
+  2.8 hours and 135 GB for pySCENIC: **3.85× faster with 96.5% lower peak
+  memory** on matched hardware. Three seeds, 16 CPUs, selected feature panels;
   [algorithms and outputs differ](docs/paper/METHODS.md#workflow-comparison-and-algorithm-differences).
+- **Paired RNA+ATAC on 817,740 cells in 1.7 hours**, against 24.6 hours for
+  SCENIC+: **14.4× faster with 57% lower measured peak memory**.
+- **Networks agree with pySCENIC's** at 94% to 98.5% of the agreement between
+  two pySCENIC runs, from 20,000 to 1.3 million cells.
+  [Binning fix and agreement](docs/paper/stopping-rule-minerva/README.md).
 - **704 human cell labels:** precomputed exploratory networks from CELLxGENE
   Census, [openly available on Zenodo](https://doi.org/10.5281/zenodo.23548341).
   Explore the endothelial-cell example below or download the full collection.
@@ -66,7 +72,8 @@
 ## Get started
 
 Current release: `v0.7.0`. Regular CPython **3.10–3.14**; Linux, macOS and Windows.
-Runs on CPUs; no GPU or Rust setup needed with prebuilt packages.
+Runs on CPUs; no GPU or Rust setup needed with prebuilt packages. A fresh
+install adds [15 other packages, against 71 for pySCENIC](docs/paper/dependency-checks/README.md).
 
 ```bash
 python -m pip install rustscenic
@@ -219,19 +226,33 @@ releases remain MIT.
 **817,740 paired RNA+ATAC cells**. Median workflow time: **102.5 vs 1,474.2
 minutes**; peak measured memory: **149.88 vs 349.05 GB**.
 
-**4× faster with 96.6% lower measured peak memory** than pySCENIC on
-**1.3 million real RNA cells**: **42.3 vs 168.4 minutes**.
+**3.85× faster with 96.5% lower peak memory** than pySCENIC on **1.3 million
+real RNA cells**. Median workflow time: **47.1 vs 168.4 minutes**; peak measured
+memory: **4.74 vs 134.88 GB**.
+
+**On a 16 GB laptop**, network inference for all 1,306,127 cells and the
+3,000-gene panel took **1.5 hours with 4.7 GB** of memory (ten cores, one run).
+Memory grows with the panel's non-zero values, so denser panels need more.
+[Laptop timings](docs/paper/stopping-rule-minerva/diagnosis/release-timings.csv)
 
 Medians of three matched seeds on 16 CPUs. Prepared-input loading through
 export; raw-data preparation excluded. RNA: 3,000 genes; paired: 5,000 genes
 and 20,000 regions; both use 256 TFs. Memory is sampled process-tree PSS.
-Measured with v0.5.0 and the documented workflow adapter; method-specific
-linking, pruning and assembly produce different networks.
+The paired workflow was measured with v0.5.0 and the RNA workflow with v0.7.0,
+both through the documented workflow adapter. pySCENIC was not rerun and the
+v0.7.0 runs used other nodes, so the RNA gains are matched-hardware estimates
+from same-node v0.7.0 and v0.5.0 runs. Method-specific linking, pruning and
+assembly produce different networks.
 
-**Biological utility:** separate activity directions closed the average external
-macro-F1 gap: **0.7123 vs 0.7113** for SCENIC+ networks on 12,315 cells from
-eight donors. This reused-cohort confirmation retains a 1.5-point recall gap.
-[Results, controls and conditions](docs/paper/RESULTS.md) ·
+**Biological utility (v0.7.0):** in three held-out bone-marrow donors, SPI1 and
+GATA1 regulon activity separated myeloid and erythroid cells with AUROC **0.995
+and 0.996**, against 0.670 and 0.667 for the TFs' own expression. RustScenic
+recovered both regulons in all three seeds; SCENIC+ recovered SPI1 in two and
+GATA1 in one. The SPI1 programme transferred unchanged to 12,315 external blood
+cells from eight donors (AUROC **0.982**), where separate activity directions
+came within 0.013 macro-F1 of SCENIC+ networks (**0.698 vs 0.711**).
+[Case study](docs/paper/case-study/README.md) ·
+[0.7.0 results](docs/paper/rerun-070/README.md) ·
 [Run the audited workflow](site_docs/validated-workflow.md)
 
 <details>
@@ -242,11 +263,11 @@ eight donors. This reused-cohort confirmation retains a 1.5-point recall gap.
   <source media="(max-width: 600px)" srcset="docs/benchmarks/atlas-workflows-20261109/pyscenic-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="docs/benchmarks/atlas-workflows-20261109/pyscenic-dark.svg">
   <source media="(min-width: 601px)" srcset="docs/benchmarks/atlas-workflows-20261109/pyscenic.svg">
-  <img src="docs/benchmarks/atlas-workflows-20261109/pyscenic.png" width="1120" alt="Configured RNA workflow: 3.98 times faster and 96.6 percent lower measured peak memory than pySCENIC at 1,306,127 cells, using 3,000 genes, 256 TFs and 16 CPUs.">
+  <img src="docs/benchmarks/atlas-workflows-20261109/pyscenic.png" width="1120" alt="Configured RNA workflow with RustScenic 0.7.0: an estimated 3.85 times faster and 96.5 percent lower peak memory than pySCENIC on matched hardware at 1,306,127 cells; measured medians 47.1 versus 168.4 minutes on different nodes. 3,000 genes, 256 TFs and 16 CPUs.">
 </picture>
 
-Peak PSS: **4.56 vs 134.88 GB**. Three matched seeds; algorithms and outputs
-differ. [Individual runs and all seven dataset sizes](docs/paper/RESULTS.md).
+Three matched seeds; algorithms and outputs differ.
+[Individual runs and all seven dataset sizes](docs/paper/RESULTS.md).
 
 </details>
 
