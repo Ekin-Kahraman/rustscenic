@@ -1,0 +1,44 @@
+atlas100000   native_cross        777 n=3000 min=25 share_at_25=0.3723 median=26.0 mean=29.63
+atlas100000   native_cross        778 n=3000 min=25 share_at_25=0.3873 median=26.0 mean=29.76
+atlas100000   native_cross        779 n=3000 min=25 share_at_25=0.3990 median=26.0 mean=29.75
+atlas100000   native_same         777 n=3000 min=25 share_at_25=0.0663 median=373.0 mean=454.19
+atlas100000   native_same         778 n=3000 min=25 share_at_25=0.0637 median=371.5 mean=452.64
+atlas100000   native_same         779 n=3000 min=25 share_at_25=0.0667 median=369.0 mean=451.44
+atlas100000   reference_cross     777 n=3000 min=25 share_at_25=0.3717 median=26.0 mean=29.80
+atlas100000   reference_original  777 n=3000 min=25 share_at_25=0.0807 median=367.0 mean=441.81
+atlas1306127  native_cross        777 n=3000 min=25 share_at_25=0.2963 median=27.0 mean=48.50
+atlas1306127  native_same         777 n=3000 min=25 share_at_25=0.0607 median=972.5 mean=1360.49
+atlas20000    native_cross        777 n=3000 min=25 share_at_25=0.4427 median=26.0 mean=26.81
+atlas20000    native_cross        778 n=3000 min=25 share_at_25=0.4190 median=26.0 mean=26.99
+atlas20000    native_cross        779 n=3000 min=25 share_at_25=0.4293 median=26.0 mean=26.93
+atlas20000    native_same         777 n=3000 min=25 share_at_25=0.2043 median=195.5 mean=230.01
+atlas20000    native_same         778 n=3000 min=25 share_at_25=0.1977 median=195.0 mean=231.04
+atlas20000    native_same         779 n=3000 min=25 share_at_25=0.1990 median=193.0 mean=230.88
+atlas20000    reference_cross     777 n=3000 min=25 share_at_25=0.4397 median=26.0 mean=26.81
+atlas20000    reference_cross     778 n=3000 min=25 share_at_25=0.4207 median=26.0 mean=26.91
+atlas20000    reference_cross     779 n=3000 min=25 share_at_25=0.4160 median=26.0 mean=27.22
+atlas20000    reference_original  777 n=3000 min=25 share_at_25=0.2037 median=194.0 mean=229.51
+atlas20000    reference_original  778 n=3000 min=25 share_at_25=0.2087 median=200.0 mean=230.86
+atlas20000    reference_original  779 n=3000 min=25 share_at_25=0.2023 median=198.0 mean=229.64
+atlas500000   native_cross        777 n=3000 min=25 share_at_25=0.3627 median=27.0 mean=38.80
+atlas500000   native_same         777 n=3000 min=25 share_at_25=0.0483 median=672.0 mean=918.22
+bmmc          native_cross        777 n=5000 min=25 share_at_25=0.3946 median=26.0 mean=28.39
+bmmc          native_cross        778 n=5000 min=25 share_at_25=0.3968 median=26.0 mean=28.35
+bmmc          native_cross        779 n=5000 min=25 share_at_25=0.3922 median=26.0 mean=28.35
+bmmc          native_same         777 n=5000 min=25 share_at_25=0.0246 median=331.0 mean=345.27
+bmmc          native_same         778 n=5000 min=25 share_at_25=0.0260 median=331.0 mean=345.00
+bmmc          native_same         779 n=5000 min=25 share_at_25=0.0264 median=333.0 mean=344.68
+bmmc          reference_cross     777 n=5000 min=25 share_at_25=0.3836 median=26.0 mean=28.64
+bmmc          reference_cross     778 n=5000 min=25 share_at_25=0.3826 median=26.0 mean=28.63
+bmmc          reference_cross     779 n=5000 min=25 share_at_25=0.3932 median=26.0 mean=28.50
+bmmc          reference_original  777 n=5000 min=25 share_at_25=0.0356 median=332.0 mean=342.07
+bmmc          reference_original  778 n=5000 min=25 share_at_25=0.0338 median=332.0 mean=342.71
+bmmc          reference_original  779 n=5000 min=25 share_at_25=0.0338 median=330.5 mean=341.35
+hdma817740    native_cross        777 n=5000 min=25 share_at_25=0.1900 median=30.0 mean=61.54
+# genes at 25 in EVERY current-rule run (both tools, all seeds) per dataset
+atlas100000   runs=4 genes=3000 share_at_25_in_every_run=0.0383
+atlas1306127  runs=1 genes=3000 share_at_25_in_every_run=0.2963
+atlas20000    runs=6 genes=3000 share_at_25_in_every_run=0.0097
+atlas500000   runs=1 genes=3000 share_at_25_in_every_run=0.3627
+bmmc          runs=6 genes=5000 share_at_25_in_every_run=0.0068
+hdma817740    runs=1 genes=5000 share_at_25_in_every_run=0.1900

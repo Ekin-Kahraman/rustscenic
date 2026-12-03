@@ -8,23 +8,55 @@ layout audit (22 November) with a white ground, bold panel letters, no titles in
 dataset names as in the text, direct rule labels in Figure 2A, Figure 4 shortened further with y
 axes from 0.2, and 300 dpi PNGs. Figure 3 now reads the bone-marrow exact-bin fidelity values
 from `stopping-rule-minerva/diagnosis/fidelity-bmmc-exact.txt` instead of constants in the script;
-the values are unchanged. No plotted value changed at any step. `build-verification.json` still
+the values are unchanged. On 23 November 2026, after co-author review, Figure 1 moved to logarithmic axes, Figure 4
+gained the 50-component expression PCA baseline already in the evidence, and Figure 5 gained the three seeds as dots
+and names the unpruned pySCENIC GRN as in Supplementary Table S13. After a further audit the same day, Figure 1's time axis
+reads "Loading to export" with a labelled tick above the highest point, and Figure 2D draws its ratio-of-1 line in the
+reference-line colour. On 24 November 2026 Figure 3's legend and panel C axis name the binning ("255 bins",
+"exact ÷ 255 bins") instead of release numbers. No plotted value changed at any step. `build-verification.json` still
 records the hashes of the earlier `validation/paper/build.py` outputs. Current SHA-256:
 
 ```
-079c6fcb98c2558df70711e9792c23b6ba58920fa7cdef08e0c142b02ec22181  figures/01-workflow-scaling.pdf
-2588451ec9c3f0a2674b5088a2c09067368ad4dbdf6010b50f4f693578ebf6c3  figures/01-workflow-scaling.png
-de8ea6034c9823c605f0bf96de9a6a7ef813f9f9ceb6f6229d27c31b7de77e83  figures/01-workflow-scaling.svg
-4143c6be6647e1d084c4c354ec4bb9947014210a49ea5a5379c257bd33c622d4  figures/02-biological-utility.pdf
-3e3eac5aa6218508f57477f50d0adceaf441cc93ddee031575ea2392ba687dfb  figures/02-biological-utility.png
-78b462d08a03bef43337f243e19f1e114bfb9af034b72f74b3e3f8920610ade3  figures/02-biological-utility.svg
-bae59f302aa34ae8144a011b548a046fa205723a386e80cd3d8b6ed347504db6  figures/03-rna-reference-recovery.pdf
-96b59dfc4dc41107d38f7da99f3e8997a86ec08ca1b0072b8c125f0508d25897  figures/03-rna-reference-recovery.png
-ac2a5c84042d85df405fda2b7b8d71777ec0807a3210fccf877ec09230d5ae3a  figures/03-rna-reference-recovery.svg
-117bb87ff74cb99bc25724f8540e3811c7c0c4fccbe56923cc0a3862273eb275  stopping-rule/results/figures/stopping-rule.png
-0a657f3241d434ed8ea63eb966f4aede7134424e1e203f43efc42e6686e70019  stopping-rule/results/figures/stopping-rule.pdf
-daeaaa12c9fd3daeccc7a50b82c518b8538d85ceea9115d6ad7a912d72f9e692  stopping-rule/results/figures/stopping-rule.svg
-c2909dae6a8252680b7a611a08d85a60447851848f2d036e7b8a93fbaf7ccb34  stopping-rule-minerva/figures/05-binning-fidelity.png
-77204ccd06381123bbb6ec74b83e12ef582579cb38996b9bdca34146ac0cc144  stopping-rule-minerva/figures/05-binning-fidelity.pdf
-658dcf7e367690f0fa10cbe6aaa007e7c18c85a3e6d60186ca7a2b6d6fce97d6  stopping-rule-minerva/figures/05-binning-fidelity.svg
+93b27b3d94a3b47067d34cdd14ec0f945d0af005fe01822cb971364b76f09aa6  figures/01-workflow-scaling.pdf
+f6d9fc06a4415328b5417430c460edc96ae77a3b8f80cca5bb98309e9a61448e  figures/01-workflow-scaling.png
+9c684b6e7953673c8ff39f1b3ee702b7165f3e07bd514313201c4a7719f6f8c1  figures/01-workflow-scaling.svg
+61f82b8b3bdad9bafc7c1e93e91b84fb793188798a207eb4dd13964933672381  figures/02-biological-utility.pdf
+c6d5b0f8be08410e7b82145c190f67a1f143863d595e546bc31b21ba96421bd9  figures/02-biological-utility.png
+ef4dc1e32e57a434aea48fe8c1972165d191ca7a1196e784c7180eb188bd4851  figures/02-biological-utility.svg
+2737d5598d40333c5187153239cb89e1fdbb270cf26ebfec4de26a9eeba4d9e7  figures/03-rna-reference-recovery.pdf
+3ef7da0275c1a941a5cca35daf938a8bd459f926ef593bbd091fa8cb6f224249  figures/03-rna-reference-recovery.png
+c68f686e4060fb41373eb54c27a8d9272c30ea838e2caccdf51336acc7da5799  figures/03-rna-reference-recovery.svg
+8051900ce863d9cdcbac09446032a4178377784c65c9a02d2c05bfc09583136b  stopping-rule/results/figures/stopping-rule.png
+2e75cecd1f141cda65c3c6bfb7e9eac2a433fcfce945f6cdc376fb72b99aa499  stopping-rule/results/figures/stopping-rule.pdf
+a1baae0c6394ba6561d02bd3a987c861cf6a6d2baabe31d874707e75885ee7a3  stopping-rule/results/figures/stopping-rule.svg
+b854cbcfce2df8315c2e32da584dcc76af222c376c88f42930819ad75b574dcb  stopping-rule-minerva/figures/05-binning-fidelity.png
+e8afdb1a9302215970e950ce7548309d067772d2187f7ae04966588702151e8f  stopping-rule-minerva/figures/05-binning-fidelity.pdf
+985f1ac68cd5e45f46757cbba1279aaed5661a9dd4701ce2fe595305b9565d39  stopping-rule-minerva/figures/05-binning-fidelity.svg
+```
+
+## RustScenic 0.7.0 values (1 December 2026)
+
+After the RustScenic 0.7.0 rerun of 29 November 2026 ([rerun-070](../rerun-070/README.md)), `preprint/figures_fix.py`
+redrew Figures 01 to 03 with the 0.7.0 RustScenic values from `rerun-070/data` (hashes checked against its
+`MANIFEST.json`; the earlier evidence checks are kept). Figure 01 (main-text Figure 1) panels A and D plot the measured
+0.7.0 atlas runs; the paired panels B, C, E and F still plot version 0.5.0. Figure 02 (main-text Figure 4) plots the
+0.7.0 RustScenic donors; its BMMC row takes both methods and the expression baseline from the 0.7.0 HPC assessment,
+and its Kang rows keep the SCENIC+ and expression values returned from HPC. Figure 03 (main-text Figure 5) plots the
+0.7.0 RustScenic bars and seeds; pySCENIC and absolute Pearson are unchanged. Main-text Figure 2 was redrawn from the
+0.7.0 stopping-rule tables by an unchanged copy of `stopping-rule/make_figure.py` (`rerun-070/scripts/make_figure2.py`)
+into `rerun-070/figures/`; the original-build figure stays in `stopping-rule/results/figures/`. Figure 3 is unchanged.
+Layout unchanged. Current SHA-256 of the redrawn files (the stopping-rule script stamps its PDF and SVG with the
+creation time, so only its PNG is reproducible byte for byte):
+
+```
+2b32b465e5b138199e2578635a20dba5d07b5b504dbd0178204ff1f03e4d6f5c  figures/01-workflow-scaling.pdf
+a3f4752da9d49d41d3d433280b59cd7d0a6354c60700f6e97fae44ef1160396c  figures/01-workflow-scaling.png
+301916bfc980efbc3d823915361642fbb37990c8b97b07f524bfcef408d13d48  figures/01-workflow-scaling.svg
+72d2154f98ae51c9aacd7fdae009b2260f6c96d763880de4d660efed51c4d2ae  figures/02-biological-utility.pdf
+8ddaa6e2394972934c8511a514fb94dafe983f6de29b98110cbd02a430f80707  figures/02-biological-utility.png
+f6841a8b7ba02c2574bedb37ef9b555c0433fee2463b1325a6a47d00dfc2b0e8  figures/02-biological-utility.svg
+fb4b73c7888326ea3e5c56a5c0595ef1ac058805e2f89de809646828e0c303f7  figures/03-rna-reference-recovery.pdf
+e4cdb016835e531c8b780686dc295db17ff2849eb38c24d795bff0de373b1e43  figures/03-rna-reference-recovery.png
+8d2afd3cdb1f4a49cc2a804a25d2464f763e55192c446442b39eff8846c411a0  figures/03-rna-reference-recovery.svg
+37e0a9c4a8e81bbb9582bd1d61a5331e1392a0bb8a961c2119b83e9d051b9556  rerun-070/figures/stopping-rule.png
 ```

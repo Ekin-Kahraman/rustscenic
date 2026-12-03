@@ -1,0 +1,63 @@
+{
+  "account": "acc_DiseaseGeneCell",
+  "collector": {
+    "id": 282056348,
+    "memory_per_slot_mb": 4000,
+    "message": "Job <282056348> is submitted to queue <premium>.",
+    "status": "submitted",
+    "threads": 1,
+    "walltime": "00:30"
+  },
+  "jobs": {
+    "atlas-paired": {
+      "id": 282056344,
+      "memory_per_slot_mb": 18000,
+      "message": "Job <282056344> is submitted to queue <premium>.\norit_res: span[hosts=1] rusage[mem=18000]\ninit mod:",
+      "status": "submitted",
+      "threads": 16,
+      "walltime": "08:00"
+    },
+    "atlas-rna": {
+      "id": 282056343,
+      "memory_per_slot_mb": 6000,
+      "message": "Job <282056343> is submitted to queue <premium>.",
+      "status": "submitted",
+      "threads": 16,
+      "walltime": "07:00"
+    },
+    "biology": {
+      "id": 282056342,
+      "memory_per_slot_mb": 8192,
+      "message": "Job <282056342> is submitted to queue <premium>.",
+      "status": "submitted",
+      "threads": 1,
+      "walltime": "00:30"
+    },
+    "holdout-777": {
+      "id": 282056345,
+      "memory_per_slot_mb": 6000,
+      "message": "Job <282056345> is submitted to queue <premium>.",
+      "status": "submitted",
+      "threads": 16,
+      "walltime": "10:00"
+    },
+    "holdout-778": {
+      "id": 282056346,
+      "memory_per_slot_mb": 6000,
+      "message": "Job <282056346> is submitted to queue <premium>.",
+      "status": "submitted",
+      "threads": 16,
+      "walltime": "10:00"
+    },
+    "holdout-779": {
+      "id": 282056347,
+      "memory_per_slot_mb": 6000,
+      "message": "Job <282056347> is submitted to queue <premium>.",
+      "status": "submitted",
+      "threads": 16,
+      "walltime": "10:00"
+    }
+  },
+  "package_signature": "da6202c2e7b08fdd1435faf2e8961dd677f37ec15ca7eb76d49253867510f6c4",
+  "recovery": "/sc/arion/scratch/huangl21/rustscenic-recovery"
+}

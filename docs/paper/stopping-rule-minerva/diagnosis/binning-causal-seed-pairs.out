@@ -1,0 +1,5 @@
+targets 1000
+{'RustScenic': np.float64(0.2221), 'arboreto_raw': np.float64(0.2396), 'arboreto_binned': np.float64(0.2275)}
+RustScenic vs arboreto_raw all9 0.2138 ratio 0.8920 | diff-seed6 0.2139 ratio 0.8924 | same-seed 0.2135
+arboreto_binned vs arboreto_raw all9 0.3292 ratio 1.3737 | diff-seed6 0.2162 ratio 0.9020 | same-seed 0.5553
+RustScenic vs arboreto_binned all9 0.2245 ratio 0.9866 | diff-seed6 0.2248 ratio 0.9879 | same-seed 0.2239

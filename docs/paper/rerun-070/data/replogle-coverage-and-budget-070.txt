@@ -1,0 +1,136 @@
+old reproduces published coverage-macro.csv: True
+old reproduces published matched-budget-macro.csv: True
+
+Table S18 (primary roster, threshold 0.5): AP
+old
+method   original  diverse_importance  reference  full_pearson  uniform  native_raw  reference_raw
+dataset                                                                                           
+k562     0.023722            0.023862   0.023590      0.029339 0.023398    0.025712       0.025577
+rpe1     0.052176            0.052241   0.052213      0.097099 0.052139    0.055976       0.055504
+new
+method   original  diverse_importance  reference  full_pearson  uniform  native_raw  reference_raw
+dataset                                                                                           
+k562     0.023740            0.023835   0.023590      0.029339 0.023398    0.025471       0.025577
+rpe1     0.052167            0.052222   0.052213      0.097099 0.052139    0.055989       0.055504
+
+Paired differences, primary roster, threshold 0.5
+old
+dataset                            comparison  TFs  mean_AP_difference  TF_bootstrap_low  TF_bootstrap_high
+   k562     diverse_importance minus original  155           +0.000140         +0.000017          +0.000322
+   k562    diverse_importance minus reference  155           +0.000272         +0.000032          +0.000674
+   k562      diverse_importance minus uniform  155           +0.000464         +0.000053          +0.001202
+   k562 diverse_importance minus full_pearson  155           -0.005477         -0.008306          -0.003022
+   k562              original minus reference  155           +0.000132         -0.000012          +0.000373
+   k562                original minus uniform  155           +0.000324         +0.000006          +0.000900
+   k562           original minus full_pearson  155           -0.005617         -0.008481          -0.003157
+   k562        native_raw minus reference_raw  155           +0.000135         -0.000363          +0.000618
+   rpe1     diverse_importance minus original  117           +0.000064         -0.000003          +0.000186
+   rpe1    diverse_importance minus reference  117           +0.000028         -0.000011          +0.000071
+   rpe1      diverse_importance minus uniform  117           +0.000102         +0.000020          +0.000239
+   rpe1 diverse_importance minus full_pearson  117           -0.044859         -0.062823          -0.028818
+   rpe1              original minus reference  117           -0.000037         -0.000154          +0.000037
+   rpe1                original minus uniform  117           +0.000037         +0.000004          +0.000082
+   rpe1           original minus full_pearson  117           -0.044923         -0.062894          -0.028864
+   rpe1        native_raw minus reference_raw  117           +0.000472         -0.000026          +0.001112
+new
+dataset                            comparison  TFs  mean_AP_difference  TF_bootstrap_low  TF_bootstrap_high
+   k562     diverse_importance minus original  155           +0.000095         -0.000087          +0.000309
+   k562    diverse_importance minus reference  155           +0.000245         +0.000017          +0.000604
+   k562      diverse_importance minus uniform  155           +0.000437         +0.000035          +0.001134
+   k562 diverse_importance minus full_pearson  155           -0.005505         -0.008299          -0.003102
+   k562              original minus reference  155           +0.000150         -0.000001          +0.000359
+   k562                original minus uniform  155           +0.000342         +0.000013          +0.000899
+   k562           original minus full_pearson  155           -0.005599         -0.008458          -0.003128
+   k562        native_raw minus reference_raw  155           -0.000105         -0.000560          +0.000296
+   rpe1     diverse_importance minus original  117           +0.000055         -0.000034          +0.000176
+   rpe1    diverse_importance minus reference  117           +0.000009         -0.000046          +0.000075
+   rpe1      diverse_importance minus uniform  117           +0.000083         +0.000007          +0.000199
+   rpe1 diverse_importance minus full_pearson  117           -0.044878         -0.062853          -0.028835
+   rpe1              original minus reference  117           -0.000046         -0.000157          +0.000016
+   rpe1                original minus uniform  117           +0.000028         +0.000002          +0.000074
+   rpe1           original minus full_pearson  117           -0.044933         -0.062921          -0.028849
+   rpe1        native_raw minus reference_raw  117           +0.000485         -0.000034          +0.001227
+
+Pearson above both RustScenic configurations at all thresholds and rosters? (min Pearson minus max(original, diverse))
+old: all positive = True; smallest gap 0.005255 at ('k562', 'all', np.float64(0.5))
+old: both RustScenic configurations above pySCENIC final in 3 of 18 dataset/roster/threshold cells
+old: original above pySCENIC in 3 of 18; diverse above pySCENIC in 11 of 18; original above tied in 16 of 18
+method                                        original  diverse_importance  reference  full_pearson  uniform
+dataset roster                     threshold                                                                
+k562    all                        0.25        0.05388             0.05402    0.05404       0.06538  0.05358
+                                   0.50        0.02306             0.02319    0.02299       0.02844  0.02279
+                                   1.00        0.00366             0.00377    0.00371       0.00964  0.00365
+        primary                    0.25        0.06053             0.06069    0.06067       0.07208  0.06016
+                                   0.50        0.02372             0.02386    0.02359       0.02934  0.02340
+                                   1.00        0.00307             0.00321    0.00314       0.01038  0.00307
+        primary_adequate_knockdown 0.25        0.08001             0.08026    0.08027       0.09742  0.07942
+                                   0.50        0.02920             0.02944    0.02905       0.03783  0.02874
+                                   1.00        0.00327             0.00347    0.00337       0.01363  0.00326
+rpe1    all                        0.25        0.10575             0.10580    0.10593       0.18178  0.10567
+                                   0.50        0.07499             0.07503    0.07503       0.14044  0.07493
+                                   1.00        0.02643             0.02645    0.02647       0.07749  0.02640
+        primary                    0.25        0.09197             0.09206    0.09227       0.14966  0.09186
+                                   0.50        0.05218             0.05224    0.05221       0.09710  0.05214
+                                   1.00        0.01428             0.01431    0.01429       0.04763  0.01428
+        primary_adequate_knockdown 0.25        0.11968             0.11995    0.12062       0.21764  0.11938
+                                   0.50        0.06954             0.06974    0.06969       0.13592  0.06946
+                                   1.00        0.01938             0.01946    0.01940       0.05464  0.01938
+new: all positive = True; smallest gap 0.005279 at ('k562', 'all', np.float64(0.5))
+new: both RustScenic configurations above pySCENIC final in 3 of 18 dataset/roster/threshold cells
+new: original above pySCENIC in 3 of 18; diverse above pySCENIC in 12 of 18; original above tied in 16 of 18
+method                                        original  diverse_importance  reference  full_pearson  uniform
+dataset roster                     threshold                                                                
+k562    all                        0.25        0.05390             0.05402    0.05404       0.06538  0.05358
+                                   0.50        0.02307             0.02316    0.02299       0.02844  0.02279
+                                   1.00        0.00365             0.00375    0.00371       0.00964  0.00365
+        primary                    0.25        0.06056             0.06068    0.06067       0.07208  0.06016
+                                   0.50        0.02374             0.02383    0.02359       0.02934  0.02340
+                                   1.00        0.00307             0.00317    0.00314       0.01038  0.00307
+        primary_adequate_knockdown 0.25        0.08008             0.08028    0.08027       0.09742  0.07942
+                                   0.50        0.02930             0.02946    0.02905       0.03783  0.02874
+                                   1.00        0.00326             0.00342    0.00337       0.01363  0.00326
+rpe1    all                        0.25        0.10582             0.10587    0.10593       0.18178  0.10567
+                                   0.50        0.07497             0.07500    0.07503       0.14044  0.07493
+                                   1.00        0.02641             0.02647    0.02647       0.07749  0.02640
+        primary                    0.25        0.09214             0.09222    0.09227       0.14966  0.09186
+                                   0.50        0.05217             0.05222    0.05221       0.09710  0.05214
+                                   1.00        0.01428             0.01442    0.01429       0.04763  0.01428
+        primary_adequate_knockdown 0.25        0.12021             0.12045    0.12062       0.21764  0.11938
+                                   0.50        0.06953             0.06962    0.06969       0.13592  0.06946
+                                   1.00        0.01938             0.01953    0.01940       0.05464  0.01938
+
+Coverage macro (primary, 0.5): mean TFs with predictions per seed
+old
+dataset             method  roster_TFs  TFs_with_predictions  mean_eligible_edges
+   k562 diverse_importance       156.0             17.666667             4.844017
+   k562           original       156.0             12.333333             1.138889
+   k562          reference       156.0             18.333333             5.732906
+   rpe1 diverse_importance       117.0             11.000000             1.965812
+   rpe1           original       117.0              6.666667             0.606838
+   rpe1          reference       117.0              9.000000             2.259259
+new
+dataset             method  roster_TFs  TFs_with_predictions  mean_eligible_edges
+   k562 diverse_importance       156.0             19.000000             4.777778
+   k562           original       156.0             13.666667             1.200855
+   k562          reference       156.0             18.333333             5.732906
+   rpe1 diverse_importance       117.0              8.666667             1.712251
+   rpe1           original       117.0              8.000000             0.735043
+   rpe1          reference       117.0              9.000000             2.259259
+
+Matched-budget macro precision (primary)
+old
+dataset  threshold  TFs  original_precision  experimental_precision  original_hits  experimental_hits
+   k562       0.25   17            0.050601                0.046901       1.029412           1.088235
+   k562       0.50   17            0.030333                0.029200       0.627451           0.676471
+   k562       1.00   12            0.003644                0.003644       0.111111           0.111111
+   rpe1       0.25   13            0.125264                0.110273       1.166667           1.025641
+   rpe1       0.50   13            0.085574                0.059311       0.717949           0.538462
+   rpe1       1.00   12            0.000000                0.000000       0.000000           0.000000
+new
+dataset  threshold  TFs  original_precision  experimental_precision  original_hits  experimental_hits
+   k562       0.25   19            0.087003                0.068431       1.043860           0.982456
+   k562       0.50   19            0.043643                0.037833       0.543860           0.578947
+   k562       1.00   15            0.001058                0.002293       0.022222           0.044444
+   rpe1       0.25   11            0.137873                0.128245       1.287879           1.212121
+   rpe1       0.50   11            0.059381                0.050290       0.484848           0.439394
+   rpe1       1.00   10            0.000000                0.000000       0.000000           0.000000

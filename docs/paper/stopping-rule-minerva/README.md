@@ -1,9 +1,9 @@
 # Stopping-rule replication at 20,000 cells and the binning fix
 
-This folder holds the compact evidence for the manuscript sections "A pre-specified
-test at 20,000 cells met 8 of 12 checks, and the original rule's cost grew with cell
-number" and "The fidelity shortfall traces to 255-bin quantisation and is corrected by
-exact binning in post hoc refits" (Figure 3).
+This folder holds the compact evidence for the manuscript sections "At 20,000 and
+100,000 cells, the original rule improved reproducibility, at a cost that grew with
+cell number" and "Exact binning brought RustScenic's networks into agreement with
+pySCENIC's" (Tables 4 and 5, Figure 3).
 
 ## What is confirmatory and what is post hoc
 
@@ -24,7 +24,7 @@ exact binning in post hoc refits" (Figure 3).
 | File | Content |
 | --- | --- |
 | `audit/checks-recomputed.csv` | The twelve checks plus descriptive scale rows |
-| `audit/recovery-differences-recomputed.csv` | Average-precision differences with 2,000-draw TF-bootstrap intervals |
+| `audit/recovery-differences-recomputed.csv` | Average-precision differences with TF-bootstrap intervals (2,000 draws at 20,000 cells; 200 draws at 100,000 cells and above) |
 | `audit/recovery-points-recomputed.csv` | Average precision per arm and seed |
 | `audit/scale-recomputed.csv` | Trees, time and peak memory per arm up to 1,306,127 cells |
 | `audit/AUDIT.json` | Archive and hash audit |

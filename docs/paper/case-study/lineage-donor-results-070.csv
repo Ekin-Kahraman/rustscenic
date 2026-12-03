@@ -1,0 +1,1456 @@
+cohort,training_cells,seed,method,measurement,TF,donor,target_cells,other_cells,status,auroc,rank_biserial,target_mean,other_mean,mean_difference,repeat
+BMMC,20000,0,expression,TF expression,SPI1,10886,556,3234,assessed,0.7448509652389406,0.48970193047788113,0.9241395890712738,0.046627784584434076,0.8775118044868397,
+BMMC,20000,0,expression,TF expression,SPI1,12710,775,2665,assessed,0.583827150033287,0.167654300066574,0.3803434024703118,0.053750888133809446,0.3265925143365023,
+BMMC,20000,0,expression,TF expression,SPI1,16710,1222,1548,assessed,0.6800874471891295,0.360174894378259,0.7692815414134492,0.0946056924818098,0.6746758489316393,
+BMMC,20000,0,expression,TF expression,GATA1,10886,131,3659,assessed,0.7349158928418686,0.4698317856837373,0.6338895704910046,0.004320771267714478,0.6295687992232901,
+BMMC,20000,0,expression,TF expression,GATA1,12710,1345,2095,assessed,0.5665037130359948,0.13300742607198957,0.23411802239577567,0.027253123755102224,0.20686489864067345,
+BMMC,20000,0,expression,TF expression,GATA1,16710,62,2708,assessed,0.7003561728689188,0.40071234573783765,0.563791798968469,0.0036620855155336278,0.5601297134529354,
+BMMC,20000,0,expression,TF expression,PAX5,10886,168,3622,assessed,0.8747806066103968,0.7495612132207936,1.8812212000290554,0.021093220061718727,1.8601279799673367,
+BMMC,20000,0,expression,TF expression,PAX5,12710,461,2979,assessed,0.8632717525935344,0.7265435051870688,2.1675255898539776,0.16266398583534142,2.004861604018636,
+BMMC,20000,0,expression,TF expression,PAX5,16710,139,2631,assessed,0.8474251385664558,0.6948502771329117,1.6851121384462864,0.008634923982420878,1.6764772144638656,
+BMMC,20000,0,expression,TF expression,EBF1,10886,168,3622,assessed,0.9031513765086376,0.8063027530172753,2.232224945511137,0.031488079299984685,2.200736866211152,
+BMMC,20000,0,expression,TF expression,EBF1,12710,461,2979,assessed,0.8340800644278569,0.6681601288557137,2.368073388966459,0.32543913177213,2.042634257194329,
+BMMC,20000,0,expression,TF expression,EBF1,16710,139,2631,assessed,0.9407958240021438,0.8815916480042876,2.692033335459318,0.016729471485046596,2.6753038639742712,
+BMMC,20000,0,expression,TF expression,TCF7,10886,722,3068,assessed,0.6814223853051968,0.36284477061039366,1.0326740953070306,0.31642631045026604,0.7162477848567645,
+BMMC,20000,0,expression,TF expression,TCF7,12710,122,3318,assessed,0.6663566339588336,0.3327132679176672,0.9156298451736326,0.1415250036750952,0.7741048414985373,
+BMMC,20000,0,expression,TF expression,TCF7,16710,95,2675,assessed,0.7550890309886867,0.5101780619773735,1.3924653567765888,0.28763591617067286,1.1048294406059158,
+BMMC,5000,777,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.9896960909936244,0.9793921819872489,0.08752711485983627,0.018956364489369416,0.06857075037046687,
+BMMC,5000,777,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9940199721600194,0.9880399443200387,0.07864824026696329,0.017492108429837613,0.06115613183712568,
+BMMC,5000,777,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.999201493294764,0.9984029865895281,0.09629202550934027,0.023575603671032706,0.07271642183830757,
+BMMC,5000,777,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.9994888688145303,0.9989777376290605,0.20494169709038612,0.00905100387767308,0.19589069321271305,
+BMMC,5000,777,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9912865647541056,0.9825731295082112,0.17810329184849955,0.020188883124070425,0.15791440872442913,
+BMMC,5000,777,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.9895858150283507,0.9791716300567015,0.2092519869097709,0.006378609808832659,0.20287337710093825,
+BMMC,5000,777,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9514263357403132,0.9028526714806264,0.03352589325187894,0.010800477123302342,0.0227254161285766,
+BMMC,5000,777,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.9476136294861708,0.8952272589723416,0.034511919264732384,0.01186889641221294,0.022643022852519443,
+BMMC,5000,777,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9535494297060353,0.9070988594120706,0.03405606250400022,0.012396063401325189,0.021659999102675034,
+BMMC,5000,777,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.9180343772231597,0.8360687544463195,0.058038167938931295,0.01035037633971769,0.0476877915992136,
+BMMC,5000,777,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9682916485524926,0.9365832971049852,0.05812081784386617,0.010313745726633556,0.04780707211723261,
+BMMC,5000,777,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.9702256158574355,0.940451231714871,0.05775762859633828,0.009895879077009062,0.04786174951932922,
+BMMC,5000,777,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7078083358915837,0.4156166717831673,0.02974586951128752,0.022870603288337277,0.006875266222950243,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6542487441747866,0.30849748834957325,0.030787773081201338,0.025842065083780813,0.004945707997420525,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.7497888093818327,0.49957761876366535,0.03048842485467577,0.021981270605007576,0.008507154249668195,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.4338335464785148,-0.1323329070429704,0.02781192609801969,0.031067726590380675,-0.003255800492360985,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.3493997923893852,-0.30120041522122964,0.033697279241420186,0.041129175746255756,-0.0074318965048355695,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.3455025730213942,-0.3089948539572116,0.03340065451145395,0.041791321473679706,-0.008390666962225755,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.46413555611911217,-0.07172888776177566,0.0235225006201935,0.02456542341074361,-0.0010429227905501097,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5891712158808933,0.17834243176178655,0.024355986651835373,0.021692074788121886,0.0026639118637134876,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6660777646675716,0.33215552933514325,0.026390360629832386,0.02150209391428317,0.004888266715549216,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.44431069265577505,-0.1113786146884499,0.022381236862484787,0.024336054437935444,-0.001954817575450657,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5447281986673882,0.0894563973347764,0.023752642637788913,0.021931887516862095,0.0018207551209268175,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.44806308667270217,-0.10387382665459566,0.02004675081813932,0.0224425962794083,-0.002395845461268982,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.43584520138990845,-0.1283095972201831,0.029952766063011657,0.03161470581963193,-0.0016619397566202745,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.3019647763723295,-0.396070447255341,0.025574086763070075,0.03318940544737012,-0.007615318684300043,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.3821408332170331,-0.23571833356593375,0.024133212935267226,0.02799470729751404,-0.0038614943622468124,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5974695876944645,0.1949391753889289,0.02106250691448169,0.016140499304870656,0.004922007609611034,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5559263958264943,0.11185279165298856,0.02668899304994343,0.02345388260523676,0.00323511044470667,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6273198885024063,0.25463977700481255,0.028428237494156145,0.021617729539956755,0.00681050795419939,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5495638739472244,0.09912774789444878,0.029566459935499872,0.02785608086494786,0.0017103790705520101,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.696413726320886,0.3928274526417721,0.029854362625139044,0.023846324642556774,0.00600803798258227,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6291117412468229,0.2582234824936458,0.03047311925052204,0.02645244587008821,0.004020673380433829,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.35158732311210045,-0.2968253537757991,0.02300165947560571,0.029812770575630466,-0.0068111111000247575,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.3437149878893808,-0.31257002422123836,0.021906405904854265,0.02959573864619003,-0.007689332741335764,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.47553545051698676,-0.048929098966026485,0.021000467508181395,0.02291668272215443,-0.001916215213973036,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5717294439031335,0.14345888780626703,0.025651451252790867,0.02321659949246156,0.0024348517603293082,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.686684500393391,0.37336900078678203,0.028371897664071194,0.02239467943326648,0.005977218230804715,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.632971851118808,0.2659437022376161,0.02575134036909532,0.021642395081529004,0.004108945287566317,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.30799930736508746,-0.3840013852698251,0.016720876203119812,0.026368810675285476,-0.009647934472165665,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.25617872257366187,-0.48764255485267627,0.020434028338990353,0.03308102798242884,-0.012646999643438486,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.15144792014103967,-0.6971041597179206,0.018231884057971017,0.03939156123563034,-0.021159677177659323,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,777,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.9896960909936244,0.9793921819872489,0.08752711485983627,0.018956364489369416,0.06857075037046687,
+BMMC,5000,777,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9940199721600194,0.9880399443200387,0.07864824026696329,0.017492108429837613,0.06115613183712568,
+BMMC,5000,777,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.999201493294764,0.9984029865895281,0.09629202550934027,0.023575603671032706,0.07271642183830757,
+BMMC,5000,777,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.9994888688145303,0.9989777376290605,0.20494169709038612,0.00905100387767308,0.19589069321271305,
+BMMC,5000,777,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9912865647541056,0.9825731295082112,0.17810329184849955,0.020188883124070425,0.15791440872442913,
+BMMC,5000,777,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.9895858150283507,0.9791716300567015,0.2092519869097709,0.006378609808832659,0.20287337710093825,
+BMMC,5000,777,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,777,reference,Gene activity without self,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,777,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.9883983351352312,0.9767966702704625,0.08036170523041027,0.019796578582292865,0.060565126648117404,
+BMMC,5000,778,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9893748108696968,0.9787496217393936,0.0687901656495205,0.01663405506820141,0.05215611058131908,
+BMMC,5000,778,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.99900378292882,0.9980075658576399,0.08598126686424559,0.019264299182903833,0.06671696768134176,
+BMMC,5000,778,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.9994680063171643,0.9989360126343285,0.20837233678933575,0.01036120300383842,0.19801113378549734,
+BMMC,5000,778,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9932615272688557,0.9865230545377115,0.18414252899073405,0.022427699212766716,0.16171482977796733,
+BMMC,5000,778,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.994201767760995,0.98840353552199,0.21036880115551274,0.008420070989219338,0.2019487301662934,
+BMMC,5000,778,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9314213749594016,0.8628427499188032,0.03398341429948824,0.013121513366358724,0.02086190093312952,
+BMMC,5000,778,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.9256611995400352,0.8513223990800705,0.0341824675756568,0.013956685557339317,0.020225782018317484,
+BMMC,5000,778,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9357235142118863,0.8714470284237725,0.03443336511043245,0.015278616905085378,0.019154748205347072,
+BMMC,5000,778,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.9198619319924309,0.8397238639848619,0.0532054617783034,0.007774901939651024,0.04543055983865238,
+BMMC,5000,778,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9728626309765684,0.9457252619531369,0.05553320069113567,0.008422205788429865,0.0471109949027058,
+BMMC,5000,778,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.9730547481774432,0.9461094963548864,0.05381621990004544,0.007908591133209894,0.045907628766835545,
+BMMC,5000,778,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.6237481258036243,0.24749625160724853,0.023842212716313437,0.01997530461816176,0.0038669080981516765,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6028186164740059,0.20563723294801184,0.025391176983435043,0.02223199634906952,0.003159180634365523,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6481471789796877,0.2962943579593753,0.023190405626575837,0.01888600810112438,0.004304397525451458,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.6911495027423753,0.3822990054847506,0.04809616041927765,0.03925938495551757,0.008836775463760084,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5376855852578719,0.07537117051574382,0.04727847750097098,0.04567905104548855,0.0015994264554824306,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.7652892266641254,0.5305784533282507,0.05217428984111699,0.03614735774598206,0.01602693209513493,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.38468019647361884,-0.23063960705276232,0.02377556873420183,0.02715527586956159,-0.0033797071353597573,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.4261281849543061,-0.1477436300913878,0.02457691368788143,0.02697701942092186,-0.00240010573304043,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5601824538922511,0.12036490778450215,0.025569668686689962,0.02386273482785111,0.0017069338588388515,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.4447519344750683,-0.11049613104986344,0.01623105844821693,0.018880601094010678,-0.0026495426457937496,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.4081938763740895,-0.18361224725182101,0.0182336791877046,0.02274632565098137,-0.00451264646327677,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.29277052461047315,-0.4144589507790537,0.017109292248435246,0.02935514451376794,-0.012245852265332695,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.45083209869951907,-0.09833580260096186,0.028666828699202798,0.03009199552056695,-0.0014251668213641523,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.27356388065121345,-0.4528722386975731,0.024883103748910205,0.03358778966583845,-0.008704685916928242,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.3662616247351527,-0.26747675052969455,0.022532113947007566,0.02668480689992318,-0.004152692952915614,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.6487882018404896,0.29757640368097915,0.02552033724507235,0.017738979331274756,0.007781357913797592,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.610806221220644,0.22161244244128797,0.029285113466126615,0.021992320022797704,0.007292793443328911,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5682059131843522,0.13641182636870441,0.030681752527684156,0.025032694724310498,0.005649057803373658,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.44356527764801146,-0.11286944470397708,0.023791172467431464,0.02513527720670578,-0.0013441047392743141,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.3279910427888397,-0.34401791442232055,0.022689380993897123,0.028130581613508444,-0.005441200619611321,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5038093606871439,0.007618721374287762,0.024662339098509314,0.02458109854040087,8.124055810844466e-05,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.3446860089833914,-0.3106279820332172,0.028871368349094224,0.035887466194580525,-0.007016097845486301,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.4206139595957803,-0.1587720808084394,0.0228302502358098,0.026762739999287573,-0.003932489763477775,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.4257605898889789,-0.14847882022204217,0.025293211362542128,0.029015123790207015,-0.003721912427664887,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5727079746221575,0.145415949244315,0.02701200661092747,0.024659312373598086,0.0023526942373293842,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.7237501664346668,0.44750033286933366,0.029391595466434176,0.022287003701637848,0.007104591764796327,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5988736852789303,0.1977473705578605,0.025268523023842176,0.022357671625113484,0.0029108513987286914,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.23505567157422147,-0.5298886568515571,0.028247009228665826,0.04251374447793827,-0.014266735249272446,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.17101578373007073,-0.6579684325398585,0.030768773234200745,0.05123952552274428,-0.020470752288543535,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.16652272835564874,-0.6669545432887025,0.02691478093403948,0.04842104102824136,-0.021506260094201878,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,778,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.9883983351352312,0.9767966702704625,0.08036170523041027,0.019796578582292865,0.060565126648117404,
+BMMC,5000,778,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9893748108696968,0.9787496217393936,0.0687901656495205,0.01663405506820141,0.05215611058131908,
+BMMC,5000,778,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.99900378292882,0.9980075658576399,0.08598126686424559,0.019264299182903833,0.06671696768134176,
+BMMC,5000,778,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.9994680063171643,0.9989360126343285,0.20837233678933575,0.01036120300383842,0.19801113378549734,
+BMMC,5000,778,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9932615272688557,0.9865230545377115,0.18414252899073405,0.022427699212766716,0.16171482977796733,
+BMMC,5000,778,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.994201767760995,0.98840353552199,0.21036880115551274,0.008420070989219338,0.2019487301662934,
+BMMC,5000,778,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,778,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,778,reference,Gene activity without self,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,778,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.9865864265915654,0.9731728531831307,0.07436137244050914,0.016671526885812603,0.057689845554696535,
+BMMC,5000,779,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9939732494099135,0.987946498819827,0.06409253928866832,0.015203319382306249,0.048889219906362066,
+BMMC,5000,779,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.9982256287612548,0.9964512575225095,0.07775804691762138,0.01973989597826807,0.05801815093935331,
+BMMC,5000,779,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.9991404651085163,0.9982809302170326,0.20218587180419242,0.01226057948003835,0.18992529232415406,
+BMMC,5000,779,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9896666696240828,0.9793333392481656,0.17284319348557267,0.024383892108951775,0.1484593013766209,
+BMMC,5000,779,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.9906162147996379,0.9812324295992758,0.20014336917562722,0.010491242878244355,0.18965212629738287,
+BMMC,5000,779,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9434064992903636,0.8868129985807272,0.033907594332697105,0.0123613472290586,0.021546247103638505,
+BMMC,5000,779,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.932942443866126,0.865884887732252,0.033896938775510206,0.012188034613470154,0.021708904162040053,
+BMMC,5000,779,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9326714265172948,0.8653428530345897,0.033546690771234844,0.013566659415704264,0.01998003135553058,
+BMMC,5000,779,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.910976594364205,0.82195318872841,0.05087589636826278,0.006579376713293084,0.044296519654969696,
+BMMC,5000,779,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9694627853536921,0.9389255707073842,0.05162326236341106,0.0076872206552397486,0.043936041708171315,
+BMMC,5000,779,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.9774652165626341,0.9549304331252682,0.05507746823069403,0.007446589230562643,0.04763087900013139,
+BMMC,5000,779,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.6718465672730831,0.34369313454616623,0.0246563825862387,0.019275843204414635,0.005380539381824066,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6496432851177146,0.29928657023542926,0.026162249793217535,0.02150745177274258,0.004654798020474957,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6932063757892556,0.3864127515785112,0.02404362331612741,0.018298515868283308,0.005745107447844101,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.915525661914885,0.8310513238297701,0.05654428692596631,0.02345156322527189,0.033092723700694424,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.8834112021009485,0.766822404201897,0.051795834070927006,0.02324752055157783,0.028548313519349177,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.9381015628722543,0.8762031257445086,0.05577572964669739,0.021260837963939887,0.03451489168275751,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.36860298403206937,-0.26279403193586126,0.024207387935805205,0.02806999349856493,-0.003862605562759726,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.41512049869878354,-0.16975900260243293,0.025670239867659223,0.028355799297637943,-0.00268555942997872,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.522576779287566,0.045153558575131925,0.026453334172646774,0.025851951235672164,0.00060138293697461,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5057528336487047,0.011505667297409428,0.01950611898703502,0.018608015894706245,0.0008981030923287739,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5338451437747869,0.06769028754957374,0.022734548887708737,0.020965200590976247,0.0017693482967324897,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.42034950207271166,-0.1593009958545767,0.023629288274449566,0.027734238353145296,-0.00410495007869573,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.44826495019198,-0.10347009961604003,0.027832687695997047,0.029305242376670947,-0.0014725546806739,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.27795194577255944,-0.4440961084548811,0.02450167080231596,0.032532323086544475,-0.008030652284228515,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.36354019969804235,-0.2729196006039153,0.02204408493852029,0.026130259060491615,-0.004086174121971323,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.629080443703594,0.2581608874071879,0.020043620501635766,0.014833352854670155,0.005210267646965611,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.4783245645944052,-0.0433508708111896,0.023960866230011212,0.02490819411296738,-0.0009473278829561678,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5535271834945442,0.10705436698908843,0.02159549411162314,0.01972795479590162,0.0018675393157215198,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4103825473943665,-0.17923490521126695,0.024735104224312854,0.02687331715903144,-0.0021382129347185877,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.35094038612842704,-0.2981192277431459,0.023114640198511165,0.02764515322076298,-0.004530513022251815,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5071056788337838,0.014211357667567537,0.025842628729699103,0.02572970913668588,0.00011291959301322138,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5146266969033796,0.029253393806759176,0.021094874591057796,0.020895847160946914,0.00019902743011088186,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5620399073737258,0.12407981474745156,0.01985512480084971,0.01720656135166875,0.002648563449180963,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5921105922714062,0.18422118454281233,0.022187403993855607,0.018567466178987597,0.00361993781486801,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5777304872243206,0.15546097444864126,0.026301235934329464,0.023887612387612382,0.0024136235467170815,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.725682261090601,0.45136452218120193,0.028882315963606284,0.02198708808389859,0.006895227879707692,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6029515937358589,0.20590318747171787,0.02508938688153091,0.022115020208043464,0.0029743666734874455,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.17315246938950074,-0.6536950612209985,0.023059251181388588,0.04118913572534781,-0.018129884543959224,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.23607349770652378,-0.5278530045869525,0.023460529887295686,0.03764279274159942,-0.014182262854303736,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.1377906561204555,-0.724418687759089,0.02072913466461853,0.04367487280485803,-0.0229457381402395,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,779,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.9865864265915654,0.9731728531831307,0.07436137244050914,0.016671526885812603,0.057689845554696535,
+BMMC,5000,779,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9939732494099135,0.987946498819827,0.06409253928866832,0.015203319382306249,0.048889219906362066,
+BMMC,5000,779,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9982256287612548,0.9964512575225095,0.07775804691762138,0.01973989597826807,0.05801815093935331,
+BMMC,5000,779,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.9991404651085163,0.9982809302170326,0.20218587180419242,0.01226057948003835,0.18992529232415406,
+BMMC,5000,779,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9896666696240828,0.9793333392481656,0.17284319348557267,0.024383892108951775,0.1484593013766209,
+BMMC,5000,779,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.9906162147996379,0.9812324295992758,0.20014336917562722,0.010491242878244355,0.18965212629738287,
+BMMC,5000,779,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,5000,779,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,5000,779,reference,Gene activity without self,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,5000,779,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.992895294154287,0.985790588308574,0.07958950711771008,0.017989565652179632,0.06159994146553045,
+BMMC,20000,777,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9962820311081522,0.9925640622163043,0.06656716540837337,0.014310087421659814,0.05225707798671356,
+BMMC,20000,777,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.9991700393729093,0.9983400787458185,0.07997144548525263,0.01817617790972566,0.061795267575526974,
+BMMC,20000,777,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.9994972138134768,0.9989944276269536,0.1885351340771188,0.014250397684669344,0.17428473639244946,
+BMMC,20000,777,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9925272599834976,0.9850545199669951,0.15633983414355163,0.02076521632703017,0.13557461781652147,
+BMMC,20000,777,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.9927306189545909,0.9854612379091818,0.18889412737799835,0.008783982880733251,0.1801101444972651,
+BMMC,20000,777,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9507814898359604,0.9015629796719209,0.03380061120595049,0.012949955714180898,0.02085065549176959,
+BMMC,20000,777,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.9384000484173577,0.8768000968347154,0.033952772006560966,0.013535534391197888,0.020417237615363078,
+BMMC,20000,777,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9448993368773181,0.8897986737546362,0.03380252226136648,0.014665090001313887,0.019137432260052593,
+BMMC,20000,777,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.9326840228736422,0.8653680457472843,0.055620402498265095,0.01047985930440153,0.04514054319386357,
+BMMC,20000,777,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9647574770874183,0.9295149541748366,0.05610232221310288,0.011196881877072807,0.04490544033603007,
+BMMC,20000,777,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.966169533520751,0.9323390670415019,0.058949727691663185,0.010118058086669608,0.04883166960499358,
+BMMC,20000,777,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.45941530634490546,-0.08116938731018908,0.02249766569722945,0.023254029658284978,-0.0007563639610555263,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5760576166555711,0.15211523331114218,0.02081293067947838,0.018916242864556305,0.0018966878149220753,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5129243900582348,0.025848780116469516,0.02095567085698367,0.020525070097311564,0.0004306007596721062,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.7711112826472006,0.5422225652944013,0.031757291055000976,0.019300285211736427,0.012457005843264549,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.743733797056188,0.48746759411237606,0.030508397674196927,0.018986598127409583,0.011521799546787344,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.7822014818697289,0.5644029637394579,0.03511497105045492,0.01989506874218839,0.01521990230826653,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7512885795259896,0.5025771590519792,0.03628107301392928,0.028262135028092474,0.008018937985836805,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.7281496096350542,0.4562992192701083,0.03177699382292381,0.024551355235319948,0.007225638587603861,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.7435667478653625,0.48713349573072495,0.03712252324407146,0.029131411842322284,0.007991111401749178,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.4785700427055321,-0.04285991458893579,0.021818751223331375,0.022728642406149923,-0.000909891182818548,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5803593260640043,0.16071865212800862,0.02202882470689162,0.018927605409705648,0.0031012192971859726,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5871223852861295,0.17424477057225896,0.023605459057071964,0.021099041775555806,0.002506417281516158,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5359175553805564,0.07183511076111282,0.023321483238940763,0.022351188831431994,0.0009702944075087698,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5838373176783878,0.16767463535677551,0.02357518188057653,0.021363929583649358,0.0022112522969271707,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5787011486232169,0.15740229724643373,0.024548455618623115,0.02246273846830502,0.0020857171503180956,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.6002140492229763,0.20042809844595255,0.022467018986102955,0.01902557094904731,0.003441448037055643,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5556824089929111,0.1113648179858222,0.022899857020303116,0.020944519919221593,0.001955337101081523,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6101008957926335,0.22020179158526698,0.02488751033912324,0.021166704541150626,0.0037208057979726157,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7196886275766029,0.4393772551532058,0.029618934639522428,0.023149304596113106,0.006469630043409322,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5774312170913273,0.15486243418265455,0.03017608785175017,0.02785822522055008,0.0023178626312000926,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.7874116647001357,0.5748233294002714,0.03241853257652262,0.023563472428390783,0.008855060148131838,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5571246471630134,0.1142492943260267,0.038423174789587,0.03622833757296725,0.002194837216619748,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5974281126065779,0.19485622521315582,0.037966828710323135,0.03326310507312894,0.004703723637194193,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6574427026254348,0.3148854052508696,0.03999172870140612,0.032506325038821345,0.007485403662584773,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4834762060481485,-0.03304758790370299,0.02399586713607837,0.024395288095895997,-0.0003994209598176257,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.41800520486594445,-0.1639895902681111,0.023122306108442004,0.02533557941798731,-0.0022132733095453043,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.47772824445882334,-0.044543511082353326,0.024733084932270083,0.02526693331134202,-0.000533848379071937,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5696233693350496,0.1392467386700993,0.0226392640438442,0.019942803484208238,0.0026964605596359603,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5877726220155974,0.17554524403119487,0.0178903441044705,0.014940603390245395,0.0029497407142251054,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6267332158002574,0.25346643160051485,0.02114971050454921,0.01619598151725183,0.00495372898729738,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,777,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.992895294154287,0.985790588308574,0.07958950711771008,0.017989565652179632,0.06159994146553045,
+BMMC,20000,777,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9962820311081522,0.9925640622163043,0.06656716540837337,0.014310087421659814,0.05225707798671356,
+BMMC,20000,777,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9991700393729093,0.9983400787458185,0.07997144548525263,0.01817617790972566,0.061795267575526974,
+BMMC,20000,777,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.9994972138134768,0.9989944276269536,0.1885351340771188,0.014250397684669344,0.17428473639244946,
+BMMC,20000,777,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9925272599834976,0.9850545199669951,0.15633983414355163,0.02076521632703017,0.13557461781652147,
+BMMC,20000,777,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.9927306189545909,0.9854612379091818,0.18889412737799835,0.008783982880733251,0.1801101444972651,
+BMMC,20000,777,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,GATA1,10886,131,3659,assessed,0.9997329600337138,0.9994659200674276,0.20577726654815434,0.0178448486935947,0.18793241785455964,
+BMMC,20000,777,reference,Gene activity,GATA1,12710,1345,2095,assessed,0.9931009395711156,0.9862018791422311,0.16789904771604625,0.032021734723902316,0.13587731299214392,
+BMMC,20000,777,reference,Gene activity,GATA1,16710,62,2708,assessed,0.9956997188735884,0.9913994377471769,0.19768448961555457,0.01293391473260355,0.18475057488295102,
+BMMC,20000,777,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,GATA1,10886,131,3659,assessed,0.9004389469445829,0.8008778938891659,0.05252154641713864,0.0164895720377211,0.03603197437941753,
+BMMC,20000,777,reference,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9581240517784422,0.9162481035568844,0.055353855378342726,0.016780927451433263,0.03857292792690946,
+BMMC,20000,777,reference,Observed-region activity,GATA1,16710,62,2708,assessed,0.9457372421022537,0.8914744842045075,0.05402428026361429,0.01690525484029796,0.037119025423316326,
+BMMC,20000,777,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,10886,131,3659,assessed,0.7368759244694145,0.47375184893882905,0.022557774756875457,0.014588490754641399,0.007969284002234059,0.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.6342827230705077,0.2685654461410154,0.023151438610785762,0.018491542158433318,0.004659896452352444,0.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,16710,62,2708,assessed,0.7053145995139849,0.4106291990279698,0.026169686257180733,0.01756478015418547,0.008604906102995264,0.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5764579234721872,0.15291584694437432,0.04285056990484158,0.03935652753390963,0.0034940423709319546,1.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.6652550327829582,0.33051006556591633,0.042686805520191475,0.03393012717821296,0.008756678341978512,1.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5913928860723305,0.18278577214466107,0.0398753866548829,0.03554062038404727,0.0043347662708356285,1.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,10886,131,3659,assessed,0.7102459897064439,0.42049197941288785,0.02790295932238837,0.018441119102082685,0.009461840220305686,2.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.6183121434465136,0.23662428689302728,0.024826602841574577,0.01993602510870631,0.004890577732868266,2.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6392052222804594,0.2784104445609188,0.02732832523199293,0.02165049270553004,0.005677832526462888,2.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,10886,131,3659,assessed,0.40555756067335796,-0.18888487865328407,0.025774338596674683,0.030367680367792683,-0.004593341771118,3.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.49138433693250877,-0.01723132613498246,0.0224575648011407,0.023013070912479155,-0.0005555061113384531,3.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,16710,62,2708,assessed,0.44901307952542047,-0.10197384094915907,0.019910737958462217,0.022490540458509543,-0.0025798025000473256,3.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,10886,556,3234,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,12710,775,2665,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,SPI1,16710,1222,1548,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,10886,131,3659,assessed,0.3092854803277081,-0.38142903934458383,0.016242601694029073,0.026473211110154358,-0.010230609416125285,4.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.18104177941815794,-0.6379164411636842,0.01905464174772114,0.03883804230555465,-0.019783400557833508,4.0
+BMMC,20000,777,reference,Random-target gene activity,GATA1,16710,62,2708,assessed,0.1557303330633249,-0.6885393338733502,0.019128590366769775,0.04136656482062281,-0.022237974453853032,4.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,777,reference,Gene activity without self,SPI1,10886,556,3234,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,SPI1,12710,775,2665,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,SPI1,16710,1222,1548,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,GATA1,10886,131,3659,assessed,0.9997329600337138,0.9994659200674276,0.20577726654815434,0.0178448486935947,0.18793241785455964,
+BMMC,20000,777,reference,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9931009395711156,0.9862018791422311,0.16789904771604625,0.032021734723902316,0.13587731299214392,
+BMMC,20000,777,reference,Gene activity without self,GATA1,16710,62,2708,assessed,0.9956997188735884,0.9913994377471769,0.19768448961555457,0.01293391473260355,0.18475057488295102,
+BMMC,20000,777,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,777,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.9883849877426445,0.976769975485289,0.07085525776270175,0.017233846341174246,0.05362141142152751,
+BMMC,20000,778,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9950909641106337,0.9901819282212674,0.0606289286311215,0.014361831066696478,0.04626709756442502,
+BMMC,20000,778,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.9984492423569613,0.9968984847139226,0.07269189216692248,0.01971208043807152,0.05297981172885097,
+BMMC,20000,778,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.9995107744367647,0.9990215488735295,0.18092028215286501,0.013021486814201845,0.16789879533866317,
+BMMC,20000,778,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9935846545590049,0.9871693091180098,0.15228471130770319,0.02078806078366213,0.13149665052404105,
+BMMC,20000,778,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.9971946919521609,0.9943893839043219,0.18029889750918743,0.008856272086457378,0.17144262542273006,
+BMMC,20000,778,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9467703202929308,0.8935406405858617,0.034139251561713595,0.013960561778022096,0.0201786897836915,
+BMMC,20000,778,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.9329760939296737,0.8659521878593475,0.034138802601885045,0.01443514079015434,0.019703661811730704,
+BMMC,20000,778,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9376844944323915,0.8753689888647831,0.03397140894304015,0.015592074201677993,0.018379334741362156,
+BMMC,20000,778,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.9319267142192524,0.8638534284385049,0.05395456635703118,0.008231533403359269,0.04572303295367191,
+BMMC,20000,778,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9708770217636257,0.9417540435272513,0.055181600752452195,0.009621807516462027,0.045559793235990166,
+BMMC,20000,778,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.9726646257206844,0.9453292514413687,0.06035639331519626,0.008762849032763254,0.051593544282433006,
+BMMC,20000,778,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.6238782628813462,0.24775652576269236,0.027236403623215416,0.023849724911160882,0.003386678712054534,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6456841977849058,0.29136839556981164,0.023968336954704995,0.020088850868580428,0.0038794860861245672,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6470830320100484,0.2941660640200967,0.029679638408113766,0.025516969916054146,0.00416266849205962,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5994828186902942,0.19896563738058837,0.026508454923180984,0.02273421872891881,0.0037742361942621726,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.6176630497466972,0.23532609949339434,0.026138026445814314,0.0214017945077188,0.004736231938095515,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6306880449802259,0.2613760899604518,0.028426296447529604,0.023108277396555917,0.005318019050973687,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5098968135324764,0.0197936270649528,0.02265229060275096,0.022365341049278877,0.0002869495534720823,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5064344247412698,0.012868849482539524,0.022327447768677924,0.022146909175747794,0.00018053859293012953,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.46450041656622554,-0.07099916686754892,0.020855575248255216,0.021804487823164773,-0.0009489125749095571,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5290343375844149,0.05806867516882974,0.024044062228234613,0.022988808590574308,0.0010552536376603056,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5067927708919271,0.013585541783854183,0.021662453531598513,0.021613365155131264,4.908837646724895e-05,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5682356935245629,0.13647138704912587,0.024394446712944058,0.02182500981620328,0.0025694368967407767,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4402337128441959,-0.11953257431160824,0.02318895142952995,0.024602369256699383,-0.0014134178271694338,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.3859141802336138,-0.22817163953277242,0.023296887848905233,0.026274504466846184,-0.0029776166179409508,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.4004800555703574,-0.19903988885928525,0.020108782849825733,0.022670254783039457,-0.0025614719332137242,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.49922600134771733,-0.0015479973045653406,0.021967339839598032,0.022369382241118656,-0.00040204240152062407,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.4358618058574585,-0.12827638828508303,0.020298263611124186,0.02369458324521918,-0.0033963196340949936,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.5116024205460523,0.023204841092104633,0.023612086565945285,0.02397416001346222,-0.0003620734475169342,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4109220045114187,-0.17815599097716261,0.022731464569277222,0.024796216366904746,-0.002064751797627523,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.40289898928765966,-0.19420202142468068,0.02169996322914925,0.024676176496320562,-0.0029762132671713112,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.36220195426652624,-0.2755960914669475,0.02301951273288502,0.027213653586108097,-0.004194140853223078,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.21739661067867788,-0.5652067786426442,0.027832254324089284,0.0410343422322624,-0.013202087908173114,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.3317727639715733,-0.3364544720568534,0.02618892287421768,0.03444669345336999,-0.008257770579152307,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.27695120789059896,-0.4460975842188021,0.024867292772560227,0.035549987846605464,-0.010682695074045238,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.345454156155595,-0.30909168768881,0.02977787303835688,0.03435288274518474,-0.0045750097068278615,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.31432209647158504,-0.3713558070568299,0.024649279625605883,0.029814805237729537,-0.0051655256121236545,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.3888928536689546,-0.2222142926620908,0.027575519618734258,0.030717355504679276,-0.003141835885945018,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.5413838929002834,0.08276778580056687,0.02067832640834863,0.018921085860769873,0.0017572405475787568,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.6110766473547391,0.2221532947094782,0.01836220413157028,0.01419125706172019,0.004170947069850089,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.6962435078858341,0.3924870157716682,0.023548387096774193,0.016281753080418078,0.007266634016356115,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,778,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.9883849877426445,0.976769975485289,0.07085525776270175,0.017233846341174246,0.05362141142152751,
+BMMC,20000,778,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9950909641106337,0.9901819282212674,0.0606289286311215,0.014361831066696478,0.04626709756442502,
+BMMC,20000,778,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9984492423569613,0.9968984847139226,0.07269189216692248,0.01971208043807152,0.05297981172885097,
+BMMC,20000,778,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.9995107744367647,0.9990215488735295,0.18092028215286501,0.013021486814201845,0.16789879533866317,
+BMMC,20000,778,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9935846545590049,0.9871693091180098,0.15228471130770319,0.02078806078366213,0.13149665052404105,
+BMMC,20000,778,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.9971946919521609,0.9943893839043219,0.18029889750918743,0.008856272086457378,0.17144262542273006,
+BMMC,20000,778,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,SPI1,10886,556,3234,assessed,0.9795770989887125,0.959154197977425,0.07900104264414555,0.0067145097828327635,0.07228653286131279,
+BMMC,20000,778,reference,Gene activity,SPI1,12710,775,2665,assessed,0.9784934939175695,0.9569869878351389,0.060957307152875166,0.008097147673817875,0.05286015947905729,
+BMMC,20000,778,reference,Gene activity,SPI1,16710,1222,1548,assessed,0.9981220158422038,0.9962440316844077,0.09095452928200386,0.011253005280305584,0.07970152400169828,
+BMMC,20000,778,reference,Gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,SPI1,10886,556,3234,assessed,0.9564357790205682,0.9128715580411364,0.041510263788968826,0.007028126159554731,0.03448213762941409,
+BMMC,20000,778,reference,Observed-region activity,SPI1,12710,775,2665,assessed,0.931871936089088,0.863743872178176,0.04013181935483871,0.008433656035021888,0.03169816331981683,
+BMMC,20000,778,reference,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9385453803439949,0.8770907606879899,0.04128124386252045,0.00912866494401378,0.032152578918506675,
+BMMC,20000,778,reference,Observed-region activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,778,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7577464929725978,0.5154929859451955,0.03149713272859973,0.018747815331666265,0.012749317396933468,0.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6844972462627852,0.3689944925255704,0.03954371201496026,0.030047845120591676,0.009495866894368581,0.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.8054556430978994,0.6109112861957988,0.03792822410398728,0.02155536831067671,0.016372855793310572,0.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.3221952122902791,-0.3556095754194418,0.019871963298926078,0.027052190045978863,-0.007180226747052786,1.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.4164185680566483,-0.16716286388670343,0.018113884992987377,0.021424586018435433,-0.003310701025448056,1.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.3797133305421282,-0.24057333891574362,0.01926416660736735,0.024171366513125864,-0.004907199905758514,1.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5942231372601362,0.1884462745202724,0.0202011260556772,0.01621754367095982,0.003983582384717379,2.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.44121672819705865,-0.1175665436058827,0.021097858812529218,0.023641428066454577,-0.002543569253925359,2.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5878410239493862,0.1756820478987724,0.02184553713323371,0.017851252668239524,0.003994284464994186,2.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.29443180149757747,-0.41113639700484506,0.022914920237722864,0.032790711014313495,-0.009875790776590631,3.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.2864683168916056,-0.42706336621678875,0.02028708742402992,0.03031581695081165,-0.01002872952678173,3.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.2441453414362865,-0.511709317127427,0.016062714960032257,0.0282009137550088,-0.012138198794976542,3.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7351713249066796,0.47034264981335916,0.03553644041288708,0.02336106405671623,0.012175376356170851,4.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.7648770804333354,0.5297541608666707,0.03742930341280972,0.023035397123202,0.014393906289607721,4.0
+BMMC,20000,778,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6864958533686886,0.37299170673737714,0.04155682060769943,0.031835411751488595,0.009721408856210832,4.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,778,reference,Gene activity without self,SPI1,10886,556,3234,assessed,0.9795770989887125,0.959154197977425,0.07900104264414555,0.0067145097828327635,0.07228653286131279,
+BMMC,20000,778,reference,Gene activity without self,SPI1,12710,775,2665,assessed,0.9784934939175695,0.9569869878351389,0.060957307152875166,0.008097147673817875,0.05286015947905729,
+BMMC,20000,778,reference,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9981220158422038,0.9962440316844077,0.09095452928200386,0.011253005280305584,0.07970152400169828,
+BMMC,20000,778,reference,Gene activity without self,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,778,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,SPI1,10886,556,3234,assessed,0.9905836926006504,0.9811673852013008,0.07697195791753693,0.018360530918134603,0.058611426999402326,
+BMMC,20000,779,rustscenic,Gene activity,SPI1,12710,775,2665,assessed,0.9950747442958301,0.9901494885916602,0.06551403399236906,0.015816312614739054,0.04969772137763001,
+BMMC,20000,779,rustscenic,Gene activity,SPI1,16710,1222,1548,assessed,0.9990553250696745,0.9981106501393491,0.08178316878728684,0.02159983051318385,0.060183338274102986,
+BMMC,20000,779,rustscenic,Gene activity,GATA1,10886,131,3659,assessed,0.999450273194403,0.9989005463888061,0.15490693884552706,0.007427129043055295,0.14747980980247177,
+BMMC,20000,779,rustscenic,Gene activity,GATA1,12710,1345,2095,assessed,0.9916945107398568,0.9833890214797136,0.13339559751054675,0.015648472821860503,0.11774712468868624,
+BMMC,20000,779,rustscenic,Gene activity,GATA1,16710,62,2708,assessed,0.9934542812217086,0.9869085624434173,0.15930337078651682,0.005652565017509501,0.15365080576900733,
+BMMC,20000,779,rustscenic,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,SPI1,10886,556,3234,assessed,0.9579529326446079,0.9159058652892158,0.03269627712464175,0.011107413105670946,0.021588864018970803,
+BMMC,20000,779,rustscenic,Observed-region activity,SPI1,12710,775,2665,assessed,0.9413438237608183,0.8826876475216365,0.03261578284815106,0.011910148110861973,0.020705634737289084,
+BMMC,20000,779,rustscenic,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9531865201706864,0.9063730403413728,0.0328546997458518,0.013196366672969055,0.01965833307288274,
+BMMC,20000,779,rustscenic,Observed-region activity,GATA1,10886,131,3659,assessed,0.9264503086606486,0.8529006173212972,0.054566479322204514,0.0106542801281801,0.043912199194024414,
+BMMC,20000,779,rustscenic,Observed-region activity,GATA1,12710,1345,2095,assessed,0.9636926298231762,0.9273852596463523,0.054176984353936024,0.011474101077919695,0.04270288327601633,
+BMMC,20000,779,rustscenic,Observed-region activity,GATA1,16710,62,2708,assessed,0.9590371420403108,0.9180742840806215,0.0561432116270826,0.011236555910854287,0.044906655716228316,
+BMMC,20000,779,rustscenic,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4812235554784372,-0.03755288904312559,0.027906281426471724,0.028414054967050358,-0.0005077735405786335,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.4633768686073957,-0.07324626278520863,0.03141222337842525,0.032547446993080355,-0.0011352236146551023,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5122963688958246,0.024592737791649277,0.0313914260070746,0.031029243421966602,0.00036218258510799586,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.8159479188615751,0.6318958377231503,0.02933356205506476,0.01646331809206789,0.01287024396299687,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.816512141672064,0.633024283344128,0.03190626957938265,0.01800129790029766,0.013904971679084988,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.8194656215752609,0.6389312431505219,0.031664371148967016,0.017942758036944218,0.013721613112022798,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.44000486067546707,-0.11999027864906586,0.023203836930455635,0.024769817995624444,-0.0015659810651688089,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.38359983053924834,-0.2328003389215033,0.020700659035726675,0.024020375637999556,-0.003319716602272881,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.43693647259332563,-0.12612705481334874,0.02610634778170811,0.027951974104637272,-0.001845626322929162,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.36970327269996184,-0.2605934546000763,0.01144695085341796,0.015287715990431473,-0.003840765137013513,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.3627940484957103,-0.2744119030085794,0.012563986466730712,0.017038277332332197,-0.004474290865601485,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.35164625720684234,-0.2967074855863153,0.012716201522290686,0.01730700546030903,-0.0045908039380183445,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.53477385067827,0.06954770135653998,0.02583012299837549,0.024847394285182303,0.0009827287131931872,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6541722447497429,0.3083444894994858,0.027395934790149144,0.02323314975085235,0.004162785039296794,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.5039280397704444,0.00785607954088885,0.024395948823539765,0.024358117307104552,3.7831516435212625e-05,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.25215248816574837,-0.49569502366850327,0.03613791920404837,0.050617931466508635,-0.014480012262460262,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.5369287824613391,0.07385756492267825,0.03081114406248695,0.02966603201844949,0.001145112044037458,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.41732084147329296,-0.16535831705341408,0.034226168901776,0.03921344995269945,-0.004987281050923449,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.5702331455800109,0.14046629116002185,0.02044035739150615,0.018834001635844953,0.001606355755661197,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.4685391272771289,-0.06292174544574225,0.022063239680887966,0.02306017067118562,-0.000996930990297653,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.4660686192415534,-0.06786276151689319,0.020977209932597714,0.021907865855352725,-0.0009306559227550103,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.31281228550744894,-0.3743754289851021,0.029827944077536667,0.03846985883660729,-0.008641914759070626,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.46505168084747717,-0.06989663830504567,0.025745290505826822,0.02767080528813923,-0.001925514782312409,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.40128710630390235,-0.1974257873921953,0.025154041319318594,0.029944185351766718,-0.004790144032448124,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,10886,556,3234,assessed,0.414467127596624,-0.17106574480675196,0.024629303009205537,0.026419062248555336,-0.0017897592393497988,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,12710,775,2665,assessed,0.43351183199176907,-0.13297633601646186,0.024513964620187307,0.026023498557566218,-0.001509533937378911,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.470833756243207,-0.058332487513585995,0.024254984777290888,0.02492321691533995,-0.000668232138049063,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,10886,131,3659,assessed,0.4754104174794348,-0.0491791650411304,0.016810018011836347,0.01766018221961548,-0.0008501642077791312,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,12710,1345,2095,assessed,0.3983023839731703,-0.2033952320536594,0.015980451944363226,0.019795725510176717,-0.0038152735658134908,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,GATA1,16710,62,2708,assessed,0.3953876209081813,-0.2092247581836374,0.015494019572308807,0.01913491444409407,-0.0036408948717852625,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,779,rustscenic,Gene activity without self,SPI1,10886,556,3234,assessed,0.9905836926006504,0.9811673852013008,0.07697195791753693,0.018360530918134603,0.058611426999402326,
+BMMC,20000,779,rustscenic,Gene activity without self,SPI1,12710,775,2665,assessed,0.9950747442958301,0.9901494885916602,0.06551403399236906,0.015816312614739054,0.04969772137763001,
+BMMC,20000,779,rustscenic,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9990553250696745,0.9981106501393491,0.08178316878728684,0.02159983051318385,0.060183338274102986,
+BMMC,20000,779,rustscenic,Gene activity without self,GATA1,10886,131,3659,assessed,0.999450273194403,0.9989005463888061,0.15490693884552706,0.007427129043055295,0.14747980980247177,
+BMMC,20000,779,rustscenic,Gene activity without self,GATA1,12710,1345,2095,assessed,0.9916945107398568,0.9833890214797136,0.13339559751054675,0.015648472821860503,0.11774712468868624,
+BMMC,20000,779,rustscenic,Gene activity without self,GATA1,16710,62,2708,assessed,0.9934542812217086,0.9869085624434173,0.15930337078651682,0.005652565017509501,0.15365080576900733,
+BMMC,20000,779,rustscenic,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,rustscenic,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,SPI1,10886,556,3234,assessed,0.9842520232422596,0.9685040464845192,0.08507454725874473,0.01173798861237285,0.07333655864637188,
+BMMC,20000,779,reference,Gene activity,SPI1,12710,775,2665,assessed,0.9921789021364158,0.9843578042728316,0.0661949721913237,0.010391408423368054,0.055803563767955644,
+BMMC,20000,779,reference,Gene activity,SPI1,16710,1222,1548,assessed,0.9994187632423654,0.9988375264847309,0.08860031604492352,0.012695736434108526,0.075904579610815,
+BMMC,20000,779,reference,Gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,SPI1,10886,556,3234,assessed,0.9640068093947848,0.9280136187895696,0.034918010707712895,0.010247929700421394,0.0246700810072915,
+BMMC,20000,779,reference,Observed-region activity,SPI1,12710,775,2665,assessed,0.9559857168795012,0.9119714337590024,0.03439196999249813,0.011347294384571754,0.023044675607926373,
+BMMC,20000,779,reference,Observed-region activity,SPI1,16710,1222,1548,assessed,0.9713375476302244,0.9426750952604488,0.034728972709625855,0.011689126254431826,0.02303984645519403,
+BMMC,20000,779,reference,Observed-region activity,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,reference,Observed-region activity,TCF7,16710,95,2675,missing_regulon,,,,,,
+BMMC,20000,779,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.8274515823333912,0.6549031646667824,0.025421607541552965,0.013157912694858508,0.012263694846694456,0.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6707174241965743,0.34143484839314864,0.024819221357063402,0.018920320890211555,0.0058989004668518474,0.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.7682990459153249,0.5365980918306499,0.024681246119984197,0.015041878285663371,0.009639367834320825,0.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,0.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.7834961159087572,0.5669922318175145,0.029139605556933762,0.017151461838653955,0.011988143718279807,1.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.5191333292985536,0.038266658597107206,0.02670496106785317,0.02622451963511677,0.0004804414327364004,1.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.8043764299640104,0.6087528599280208,0.03383664428015125,0.02103842555466453,0.01279821872548672,1.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,1.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.6305972846954346,0.26119456939086927,0.027227424956586452,0.023203015375429167,0.004024409581157285,2.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6451637111904618,0.29032742238092357,0.031005161290322585,0.025935006793038753,0.0050701544972838325,2.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.6271454746528968,0.25429094930579366,0.028748941813872116,0.024260692328254476,0.0044882494856176396,2.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,2.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.2512310188954588,-0.4975379622090824,0.024760667328206403,0.034760859829825345,-0.010000192501618942,3.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.32763009138776256,-0.3447398172244749,0.02236992213570634,0.029067141101119232,-0.006697218965412893,3.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.22489580557987288,-0.5502083888402542,0.02043518257237993,0.03136857346520538,-0.010933390892825447,3.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,3.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,10886,556,3234,assessed,0.4824796007349964,-0.03504079853000719,0.022900831059290496,0.023319013498816456,-0.00041818243952596035,4.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,12710,775,2665,assessed,0.6826285783453367,0.3652571566906735,0.02513837597330367,0.018890185676392574,0.006248190296911097,4.0
+BMMC,20000,779,reference,Random-target gene activity,SPI1,16710,1222,1548,assessed,0.47388161483906166,-0.05223677032187668,0.02683760370224053,0.02767809409248864,-0.0008404903902481074,4.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,10886,131,3659,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,12710,1345,2095,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,GATA1,16710,62,2708,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,PAX5,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,10886,168,3622,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,12710,461,2979,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,EBF1,16710,139,2631,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,10886,722,3068,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,12710,122,3318,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Random-target gene activity,TCF7,16710,95,2675,missing_regulon,,,,,,4.0
+BMMC,20000,779,reference,Gene activity without self,SPI1,10886,556,3234,assessed,0.9842472960407185,0.968494592081437,0.08535689709102283,0.011830926837138017,0.07352597025388481,
+BMMC,20000,779,reference,Gene activity without self,SPI1,12710,775,2665,assessed,0.992185680566483,0.9843713611329661,0.06665227489481065,0.010469238926502977,0.056183035968307676,
+BMMC,20000,779,reference,Gene activity without self,SPI1,16710,1222,1548,assessed,0.9994155914183128,0.9988311828366256,0.08902722550345123,0.01278957420514549,0.07623765129830573,
+BMMC,20000,779,reference,Gene activity without self,GATA1,10886,131,3659,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,GATA1,12710,1345,2095,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,GATA1,16710,62,2708,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,PAX5,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,PAX5,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,PAX5,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,EBF1,10886,168,3622,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,EBF1,12710,461,2979,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,EBF1,16710,139,2631,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,TCF7,10886,722,3068,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,TCF7,12710,122,3318,missing_regulon,,,,,,
+BMMC,20000,779,reference,Gene activity without self,TCF7,16710,95,2675,missing_regulon,,,,,,

@@ -17,6 +17,17 @@ for entry in json.loads((E/'manifest.json').read_text())['files']:
     if entry['path'] == 'scaling/consolidated-runs.csv':
         assert hashlib.sha256((E/entry['path']).read_bytes()).hexdigest() == entry['sha256']
 runs = pd.read_csv(E/'scaling/consolidated-runs.csv')
+# RNA panels plot the RustScenic 0.7.0 runs of 29 November 2026 (pySCENIC was not rerun), as in the paper's Figure 1.
+R = ROOT / 'docs/paper/rerun-070/data'
+for entry in json.loads((R/'MANIFEST.json').read_text())['files']:
+    if entry['path'] == 'workflow-runs-070.csv':
+        assert hashlib.sha256((R/entry['path']).read_bytes()).hexdigest() == entry['sha256']
+runs070 = pd.read_csv(R/'workflow-runs-070.csv')
+runs = pd.concat([runs[~(runs.dataset.eq('atlas') & runs.method.eq('rustscenic'))],
+                  runs070[runs070.rustscenic_version.astype(str).eq('0.7.0')][runs.columns]], ignore_index=True)
+# Headline gains are the paper's: same-allocation pairs for SCENIC+ and, for 0.7.0 against pySCENIC,
+# the matched-hardware estimate (the two ran on different nodes; see the paper's Methods).
+perf = pd.read_csv(ROOT/'docs/paper/tables/workflow-performance.csv').astype({'rustscenic_version': str})
 # Layout, palette and typography match the live README's make_figure.py.
 plt.rcParams.update({'font.family':'DejaVu Sans','svg.fonttype':'path','svg.hashsalt':'rustscenic-atlas-20261109',
     'pdf.fonttype':42,'font.size':11,'axes.spines.top':False,'axes.spines.right':False})
@@ -26,10 +37,9 @@ def draw(dataset, dark=False, mobile=False):
     paired = dataset == 'hdma'
     comparator = 'SCENIC+' if paired else 'pySCENIC'
     rows = runs[runs.dataset.eq(dataset)]
-    final = rows[rows.cells.eq(rows.cells.max())]
-    med = final.groupby('method')[['input_to_export_s','peak_pss_gb']].median()
-    gain = med.loc['reference','input_to_export_s']/med.loc['rustscenic','input_to_export_s']
-    memory = 100*(1-med.loc['rustscenic','peak_pss_gb']/med.loc['reference','peak_pss_gb'])
+    row = perf[perf.dataset.eq(dataset) & perf.cells.eq(rows.cells.max())
+               & perf.rustscenic_version.eq('0.5.0' if paired else '0.7.0')].squeeze()
+    gain, memory = row.speedup, row.memory_reduction_percent
     bg, fg, muted, grid = ('#141414','#E6EDF3','#9DA7B3','#303B47') if dark else ('#FFFFFF','#24292F','#57616C','#D8DFE5')
     orange, teal = '#D46F40', '#449F95'
     fig = plt.figure(figsize=(8.4,12.4) if mobile else (15.4,8.6), facecolor=bg)
@@ -50,7 +60,7 @@ def draw(dataset, dark=False, mobile=False):
         ncol=2,frameon=False,fontsize=11.2 if mobile else 12,handlelength=2.8,columnspacing=2.2)
     for t in legend.get_texts(): t.set_color(fg)
     positions = [(.13,.52,.82,.265),(.13,.16,.82,.265)] if mobile else [(.075,.25,.385,.47),(.58,.25,.385,.47)]
-    metrics = [('input_to_export_s',3600 if paired else 60,'A  Runtime',f'{gain:.1f}× faster','Workflow time (hours)' if paired else 'Workflow time (min)'),
+    metrics = [('input_to_export_s',3600 if paired else 60,'A  Runtime',f'{gain:.3g}× faster','Workflow time (hours)' if paired else 'Workflow time (min)'),
                ('peak_pss_gb',1,'B  Memory',f'{memory:.1f}% lower memory','Peak memory (GB, PSS)')]
     for pos,(metric,divisor,label,benefit,ylabel) in zip(positions,metrics):
         ax=fig.add_axes(pos,facecolor=bg)
@@ -81,12 +91,18 @@ def draw(dataset, dark=False, mobile=False):
         for spine in ax.spines.values():
             spine.set_color(muted);spine.set_linewidth(.8)
     largest = '817,740' if paired else '1.3M'
-    if mobile:
+    if mobile and paired:
         foot = [f'Gains vs {comparator} at {largest}. Three seeds; lines: medians.',
                 'Prepared inputs through export · different algorithms · PSS']
-    else:
+    elif mobile:
+        foot = [f'RustScenic 0.7.0. Gains vs {comparator} at {largest}: matched-hardware estimate.',
+                'Three seeds; lines: medians · prepared inputs through export · PSS']
+    elif paired:
         foot = [f'Gains vs {comparator} at {largest}. Three seeds per size. Points: runs; lines: medians.',
                 'Prepared inputs through export; raw preparation excluded. Algorithms and outputs differ. CPU models vary across sizes.']
+    else:
+        foot = [f'RustScenic 0.7.0. Gains vs {comparator} at {largest}: matched-hardware estimate (the tools ran on different nodes).',
+                'Three seeds per size. Points: runs; lines: medians. Prepared inputs through export; raw preparation excluded.']
     for y,line in zip((.075,.045) if mobile else (.125,.080),foot):
         fig.text(.07 if mobile else .075,y,line,color=muted,fontsize=10 if mobile else 11.5)
     stem=('scenicplus' if paired else 'pyscenic')+('-mobile' if mobile else '')+('-dark' if dark else '')

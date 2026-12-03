@@ -11,6 +11,15 @@ docs/paper/figures/0{1,2,3}-*.{svg,pdf,png}; no tables, RESULTS.md or
 build-verification.json. The plotted values are those of build.py.
 22 November 2026 (layout audit): bold panel letters, no titles inside the images (captions carry them),
 dataset names as in the text, Figure 4 shortened with y axes from 0.2, a thinner halo in Figure 5, 300 dpi.
+23 November 2026 (co-author review): Figure 1 on logarithmic axes; Figure 4 adds the 50-component expression
+PCA baseline already in the evidence; Figure 5 adds the three seeds as dots and names the unpruned pySCENIC GRN as
+in Supplementary Table S13. No plotted value changed.
+1 December 2026 (RustScenic 0.7.0 rerun): RustScenic values now come from the 0.7.0 rerun of 29 November 2026
+(docs/paper/rerun-070/data, hashes checked against its MANIFEST.json). Figure 1A and D plot the measured 0.7.0
+atlas runs (the paired panels keep the version 0.5.0 runs); Figure 4 plots the 0.7.0 RustScenic donors (the
+BMMC row uses the 0.7.0 HPC assessment for both methods and the expression baseline; the Kang rows keep the
+SCENIC+ and expression values returned from HPC); Figure 5 plots the 0.7.0 RustScenic bars and seeds (pySCENIC
+and absolute Pearson unchanged). The earlier evidence checks are kept. Layout unchanged.
 """
 from pathlib import Path
 import hashlib
@@ -21,6 +30,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 import matplotlib.patheffects as pe
+from matplotlib.ticker import FuncFormatter, LogLocator, NullFormatter
 import numpy as np
 import pandas as pd
 
@@ -86,6 +96,27 @@ rna = ref.groupby(['reference', 'method', 'stage'])[['average_precision', 'refer
     'retained_reference_recall', 'retained_hits_over_uniform']].mean().reset_index()
 infer = csv('rna-inference/analysis/reference-comparison.csv').set_index('reference')
 
+# ---- RustScenic 0.7.0 rerun values (rerun-070/data; see rerun-070/README.md) ----
+R = PAPER / 'rerun-070/data'
+for f in json.loads((R / 'MANIFEST.json').read_text())['files']:
+    data = (R / f['path']).read_bytes()
+    assert len(data) == f['bytes'] and hashlib.sha256(data).hexdigest() == f['sha256'], f['path']
+rcsv = lambda name: pd.read_csv(R / name, float_precision='round_trip')
+runs070 = rcsv('workflow-runs-070.csv')
+assert len(runs070) == 12 and runs070.status.eq('complete').all()
+plot_runs = pd.concat([runs[~(runs.dataset.eq('atlas') & runs.method.eq('rustscenic'))],
+                       runs070[runs070.rustscenic_version.astype(str).eq('0.7.0')][runs.columns]], ignore_index=True)
+assert len(plot_runs) == 42
+folds070 = rcsv('bmmc-utility-folds-070.csv')
+donors070 = folds070[folds070.group.eq('primary')].groupby(['n', 'name', 'donor']).macro_f1.mean().reset_index()
+kang070 = rcsv('kang-folds-070.csv')
+ref070 = rcsv('rna-reference-recovery-per-seed-070.csv')
+rna070 = ref070.groupby(['reference', 'method', 'stage'])[['average_precision', 'reference_prevalence',
+    'retained_reference_recall', 'retained_hits_over_uniform']].mean().reset_index()
+for reference in infer.index:  # pySCENIC rows unchanged, so its unpruned mean still equals the evidence value
+    value = rna070.set_index(['reference', 'method', 'stage']).loc[(reference, 'reference', 'inference'), 'average_precision']
+    assert np.isclose(value, infer.loc[reference, 'arboreto_mp_sparse'], rtol=0, atol=1e-12), reference
+
 # ---- figures: build.py styling, with text sized for a 6.85 in (174 mm) column ----
 PRINT_WIDTH_IN = 6.85
 # Data colours: stronger versions of the earlier '#D46F40' orange, '#57616C' grey and '#9DA7B3'
@@ -127,15 +158,21 @@ body, head = text_size(fig, 7.2), text_size(fig, 7.8)
 style = {'rustscenic': dict(ls='-', lw=pt(fig, 2.0)), 'reference': dict(ls='--', lw=pt(fig, 1.6))}
 marker_style = dict(ms=pt(fig, 3.8), mew=pt(fig, 1.25))
 for col, (dataset,title) in enumerate([('atlas','Mouse brain atlas (RNA)'),('bmmc','BMMC (RNA + ATAC)'),('hdma','HDMA (RNA + ATAC)')]):
-    subset = runs[runs.dataset.eq(dataset)]
-    for row,(metric,label,scale) in enumerate([('input_to_export_s','Analysis + export (min)',60),('peak_pss_gb','Peak sampled PSS (GB)',1)]):
+    subset = plot_runs[plot_runs.dataset.eq(dataset)]  # atlas RustScenic: measured 0.7.0 runs
+    for row,(metric,label,scale) in enumerate([('input_to_export_s','Loading to export (min)',60),('peak_pss_gb','Peak sampled PSS (GB)',1)]):
         ax=axes[row,col]
         for method,color,marker in [('rustscenic',ORANGE,'o'),('reference',GREY,'s')]:
             s=subset[subset.method.eq(method)]
             med=s.groupby('cells')[metric].median()/scale
             ax.plot(med.index/1000,med.values,color=color,marker=marker,**style[method],**marker_style)
             ax.scatter(s.cells/1000,s[metric]/scale,color=color,s=pt(fig, 3.3)**2,alpha=.75,linewidths=0)
-        ax.set_ylim(bottom=0);ax.set_xlabel('Cells (thousands)',fontsize=body);ax.set_ylabel(label,fontsize=body)
+        ax.set_xscale('log');ax.set_yscale('log')
+        for axis in (ax.xaxis, ax.yaxis):
+            axis.set_major_locator(LogLocator(base=10, subs=(1.0, 2.0, 5.0)))
+            axis.set_major_formatter(FuncFormatter(lambda v, _: f'{v:,.0f}' if v >= 1 else f'{v:g}'))
+            axis.set_minor_formatter(NullFormatter())
+        lo,hi=ax.get_ylim(); ax.set_ylim(lo,hi*1.6)  # so a labelled tick sits above the highest point
+        ax.set_xlabel('Cells (thousands)',fontsize=body);ax.set_ylabel(label,fontsize=body)
         ax.tick_params(labelsize=body)
         ax.grid(axis='y')
         if row==0:ax.set_title(title,pad=12,fontsize=head)
@@ -159,27 +196,41 @@ for sub,letter,label in zip(subfigs,'ABC',rows):
 for col,n in enumerate([5000,20000]):
     for row in [0,1,2]:
         ax=axes[row,col]
-        if row==0:
-            left=donors[(donors.n==n)&(donors.name=='rust_common')].set_index('donor').macro_f1
-            right=donors[(donors.n==n)&(donors.name=='reference_common')].set_index('donor').macro_f1
-        elif row==1:
-            left=corrected[(corrected.n==n)&(corrected['mode']=='signed')].groupby('donor').macro_f1.mean()
+        if row==0:  # 0.7.0 HPC assessment, both methods
+            left=donors070[(donors070.n==n)&(donors070.name=='rust_common')].set_index('donor').macro_f1
+            right=donors070[(donors070.n==n)&(donors070.name=='reference_common')].set_index('donor').macro_f1
+        elif row==1:  # 0.7.0 RustScenic networks, corrected native scorer; SCENIC+ as returned from HPC
+            sel=kang070[kang070.training_cells.eq(n)&kang070.arm.eq('rustscenic-signed-seeded-common')]
+            assert len(sel)==24
+            left=sel.groupby('donor').macro_f1.mean()
             right=external[(external.training_cells==n)&(external.feature_set=='reference-signed-common')].groupby('donor').macro_f1.mean()
-        else:
+        else:  # 0.7.0 RustScenic directional; SCENIC+ directional as returned from HPC
+            sel=kang070[kang070.training_cells.eq(n)&kang070.arm.eq('rustscenic-directional-dirpkg')]
+            assert len(sel)==24
+            left=sel.groupby('donor').macro_f1.mean()
             selected=directional[directional.training_cells.eq(n)&directional['mode'].eq('directional')]
-            left=selected[selected.method.eq('rustscenic')].groupby('donor').macro_f1.mean()
             right=selected[selected.method.eq('reference')].groupby('donor').macro_f1.mean()
         assert set(left.index)==set(right.index)
+        if row==0:
+            pca=folds070[folds070.group.eq('primary')&folds070.name.eq('expression_pca50')&folds070.n.eq(n)]
+            assert pca.groupby('donor').macro_f1.nunique().eq(1).all()  # identical across seeds
+            pca=pca.groupby('donor').macro_f1.mean()
+        else:  # recorded once (20,000-cell run, seed 777); uses no network, so it applies to both columns
+            pca=external[external.feature_set.eq('expression-pca50')].set_index('donor').macro_f1
+            assert len(pca)==8
+        assert set(pca.index)==set(left.index)
         for donor in left.index:
             ax.plot([0,1],[left[donor],right[donor]],color=CONNECTOR,lw=pt(fig, 1.6),zorder=1)
         # printed: connectors 1.6 pt, donor points 3.6 pt across with a 1.25 pt edge, mean bars 2.5 pt
         donor_style = dict(s=pt(fig, 3.6)**2, linewidths=pt(fig, 1.25), zorder=2)
         ax.scatter(np.zeros(len(left)),left,color=ORANGE,**donor_style)
         ax.scatter(np.ones(len(right)),right,color=GREY,**donor_style)
-        for x,values,color in [(0,left,ORANGE),(1,right,GREY)]:
+        ax.scatter(np.full(len(pca),2),pca,color='white',edgecolors=BASELINE,marker='D',**donor_style)
+        for x,values,color in [(0,left,ORANGE),(1,right,GREY),(2,pca,BASELINE)]:
             ax.plot([x-.10,x+.10],[values.mean()]*2,color=color,lw=pt(fig, 2.5))
-            ax.text(x, .90, f'Mean {values.mean():.3f}',ha='center',fontsize=body,color=color,transform=ax.get_xaxis_transform())
-        ax.set(xticks=[0,1],xticklabels=['RustScenic','SCENIC+ networks'],ylim=(.2,.9),xlim=(-.35,1.35))
+            ax.text(x, .93, f'Mean {values.mean():.3f}',ha='center',fontsize=body,color=color,transform=ax.get_xaxis_transform())
+        ax.set(xticks=[0,1,2],xticklabels=['RustScenic','SCENIC+ networks','Expression PCA'],ylim=(.2,1.1),xlim=(-.4,2.4),
+               yticks=[.2,.4,.6,.8,1.0])
         ax.set_ylabel('Macro-F1',fontsize=body)
         ax.tick_params(labelsize=body)
         ax.set_title(f'{n:,}-cell training networks',pad=10,fontsize=body,fontweight='normal')
@@ -193,15 +244,22 @@ fig,axes=plt.subplots(2,2,figsize=(11,5.6),layout='constrained')
 fig.get_layout_engine().set(hspace=.06)
 body, head = text_size(fig, 7.0), text_size(fig, 7.8)
 for i,(ax,(reference,title)) in enumerate(zip(axes.flat,labels.items())):
-    sub=rna[rna.reference.eq(reference)].set_index(['method','stage'])
-    values=[infer.loc[reference,'rustscenic'],infer.loc[reference,'arboreto_mp_sparse'],
+    sub=rna070[rna070.reference.eq(reference)].set_index(['method','stage'])
+    values=[sub.loc[('rustscenic','inference'),'average_precision'],infer.loc[reference,'arboreto_mp_sparse'],
         infer.loc[reference,'absolute_pearson'],sub.loc[('rustscenic','motif_pruned'),'average_precision'],
         sub.loc[('reference','motif_pruned'),'average_precision']]
     ax.bar(range(5),values,color=[ORANGE,GREY,BASELINE,ORANGE,GREY])
+    seeds=ref070[ref070.reference.eq(reference)]
+    for x,(method,stage) in zip([0,1,3,4],[('rustscenic','inference'),('reference','inference'),
+                                     ('rustscenic','motif_pruned'),('reference','motif_pruned')]):
+        per=seeds[seeds.method.eq(method)&seeds.stage.eq(stage)].average_precision
+        assert len(per)==3 and np.isclose(per.mean(),values[x],rtol=0,atol=1e-12), (reference,method,stage)
+        ax.scatter(x+np.array([-.18,0,.18]),per.values,s=pt(fig,3.2)**2,color='white',edgecolors='#24292F',
+                   linewidths=pt(fig,.9),zorder=3)
     # printed 1.6 pt, with a thin white halo so the dotted line reads across the darker bars
     ax.axhline(sub.reference_prevalence.iloc[0],color='#24292F',ls=':',lw=pt(fig, 1.6),label='Reference prevalence',
                path_effects=[pe.Stroke(linewidth=pt(fig, 2.0), foreground='white'), pe.Normal()])
-    ax.set(xticks=range(5),xticklabels=['RustScenic\nGRN','arboreto\nGRN','Absolute\nPearson','RustScenic\npruned','pySCENIC\npruned'])
+    ax.set(xticks=range(5),xticklabels=['RustScenic\nGRN','pySCENIC\nGRN','Absolute\nPearson','RustScenic\npruned','pySCENIC\npruned'])
     if i%2==0:ax.set_ylabel('Average precision',fontsize=body)
     ax.tick_params(labelsize=body)
     ax.set_title(title,pad=10,fontsize=head);ax.set_ylim(0,max(values)*1.22);ax.grid(axis='y')

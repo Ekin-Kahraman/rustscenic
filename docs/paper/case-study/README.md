@@ -24,13 +24,21 @@ exclusive role for SPI1 in myeloid cells.
 
 | Evidence | SPI1 / myeloid | GATA1 / erythroid |
 | --- | ---: | ---: |
-| Gene-activity AUROC, donor mean | 0.9951 | 0.9959 |
-| Range of donor means | 0.9907–0.9989 | 0.9928–0.9995 |
-| Observed-region activity AUROC | 0.9452 | 0.9545 |
+| Gene-activity AUROC, donor mean | 0.9950 | 0.9955 |
+| Range of donor means | 0.9906–0.9989 | 0.9926–0.9995 |
+| Observed-region activity AUROC | 0.9449 | 0.9543 |
 | TF's own expression AUROC | 0.6696 | 0.6673 |
-| Size-matched random-target AUROC | 0.4796 | 0.5100 |
-| Gene activity after removing the TF's own gene | 0.9951 | 0.9959 |
-| External PBMC gene-activity AUROC, eight donors | 0.9824 | No erythroid lineage sampled |
+| Size-matched random-target AUROC | 0.5115 | 0.5349 |
+| Gene activity after removing the TF's own gene | 0.9950 | 0.9955 |
+| External PBMC gene-activity AUROC, eight donors | 0.9816 | No erythroid lineage sampled |
+
+These are the values in the paper: RustScenic 0.7.0 refits of the same design (29 November 2026),
+in [lineage-summary-070.csv](lineage-summary-070.csv) and
+[lineage-donor-results-070.csv](lineage-donor-results-070.csv), computed by
+[case_study_bmmc.py](../rerun-070/scripts/bmmc-holdout/case_study_bmmc.py); the PBMC value is in
+[kang-summary-070.json](../rerun-070/data/kang-summary-070.json). The figure, the other files and the
+audit on this page are from the original version 0.5.0 networks. Their values differ from those above
+by at most 0.032, in the random-target controls, whose target sets changed with the networks.
 
 AUROC is the probability that a randomly selected target-lineage cell receives
 a higher score than a non-target cell, counting ties as one half. It is not

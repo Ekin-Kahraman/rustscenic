@@ -1,0 +1,8 @@
+{
+ "total_nnz": 2624828308,
+ "wide_genes": 6000,
+ "std_genes": 3000,
+ "wide_nnz_upper": 1861907965,
+ "std_nnz_upper": 157452165,
+ "extra_nnz_upper": 1704455800
+}

@@ -1,0 +1,41 @@
+{
+  "TFs": 256,
+  "cells": 1306127,
+  "gene_correlation_s": {
+    "3000": 10.287146789953113,
+    "6000": 69.43903539143503
+  },
+  "gene_network_s": {
+    "3000": 2870.8906748685986,
+    "6000": 6270.346317676827
+  },
+  "gene_network_wide_to_standard_ratio": 2.1841118411671396,
+  "memory": {
+    "3000_full_workflow_process_pss_mb": 4855.450624,
+    "6000_GRN_only_process_pss_mb": 46352.247808
+  },
+  "sampled_stage_pss": {
+    "grn_correlation": {
+      "3000": {
+        "peak_pss_mb": 4741.32992,
+        "samples": 10
+      },
+      "6000": {
+        "peak_pss_mb": 46352.247808,
+        "samples": 65
+      }
+    },
+    "grn_inference": {
+      "3000": {
+        "peak_pss_mb": 4855.450624,
+        "samples": 2711
+      },
+      "6000": {
+        "peak_pss_mb": 45231.726592,
+        "samples": 5811
+      }
+    }
+  },
+  "scope": "Same allocation and cells. Timings compare the named stages. Whole-process peaks cover different stage sets.",
+  "seed": 777
+}

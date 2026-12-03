@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "<environment>/data/../venv-pyscenic/bin/pyscenic", line 6, in <module>
+    from pyscenic.cli.pyscenic import main
+  File "<environment>/venv-pyscenic/lib/python3.10/site-packages/pyscenic/cli/pyscenic.py", line 21, in <module>
+    from ctxcore.rnkdb import RankingDatabase, opendb
+  File "<environment>/venv-pyscenic/lib/python3.10/site-packages/ctxcore/__init__.py", line 5, in <module>
+    from pkg_resources import DistributionNotFound, get_distribution
+ModuleNotFoundError: No module named 'pkg_resources'
+exit 1
