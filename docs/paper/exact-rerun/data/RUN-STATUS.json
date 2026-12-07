@@ -1,0 +1,183 @@
+{
+  "collected_at_utc": "2026-12-07T01:29:24.090038+00:00",
+  "jobs": {
+    "b-n100000-s777": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "b-n100000-s778": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "b-n100000-s779": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "b-n20000-s777": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "b-n20000-s778": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "b-n20000-s779": {
+      "arms": {
+        "current": "complete",
+        "original": "complete",
+        "trees100": "complete",
+        "trees1000": "complete",
+        "trees25": "complete",
+        "trees250": "complete",
+        "trees50": "complete",
+        "trees500": "complete"
+      },
+      "status": "complete"
+    },
+    "f-n100000-s777": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "f-n100000-s778": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n100000-s777": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n100000-s778": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n100000-s779": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n1306127-s777": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n1306127-s778": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n1306127-s779": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n20000-s777": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n20000-s778": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n20000-s779": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n500000-s777": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n500000-s778": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    },
+    "s-n500000-s779": {
+      "arms": {
+        "pyscenic": "complete",
+        "rustscenic": "complete"
+      },
+      "status": "complete"
+    }
+  },
+  "not_run": {},
+  "status": "complete"
+}

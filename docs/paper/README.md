@@ -1,6 +1,6 @@
 # RustScenic paper evidence
 
-Paper evidence directory, updated 2 December 2026.
+Paper evidence directory, updated 7 December 2026.
 
 **Positioning:** a scalable Rust implementation of core SCENIC-style analysis
 stages, with measured workflow gains and an explicit biological trade-off.
@@ -28,6 +28,11 @@ stages, with measured workflow gains and an explicit biological trade-off.
 - [RustScenic 0.7.0 rerun](rerun-070/README.md): the 29 November 2026 HPC refits
   with the released defaults (30 of 49 jobs), their scoring against the published
   values and the data behind the 0.7.0 tables and Figures 1, 2, 4 and 5.
+- [Exact-binning rerun](exact-rerun/README.md): the 6 to 7 December 2026 HPC package
+  (RustScenic 0.7.0 and pySCENIC 0.12.1 in the same job at four cell numbers and on a full
+  panel, and RustScenic tree budgets), its returned summaries, the laptop analyses
+  (fidelity intervals, regulon agreement, correlation baselines, regulon response to
+  perturbation) and the scripts for Figures 04 to 07 and Supplementary Tables S19 to S24.
 - [Dependency checks](dependency-checks/README.md): fresh dependency resolution
   for RustScenic 0.7.0, pySCENIC 0.12.1 and SCENIC+, and SCENIC+ tree counts.
 - [Verified results](RESULTS.md): complete performance and biological tables for

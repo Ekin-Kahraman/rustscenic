@@ -1,0 +1,2 @@
+RustScenic exact-binning reruns: 20 of 20 jobs completed every arm; 0 did not.
+
