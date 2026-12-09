@@ -1,0 +1,19 @@
+# Packages the jobs import, at the versions of the recovery environment that ran the published benchmarks.
+# rustscenic itself is installed separately (0.7.0 or 0.5.0) from the bundled PyPI wheels.
+numpy==1.23.5
+pandas==1.5.3
+scipy==1.12.0
+anndata==0.10.5.post1
+h5py==3.10.0
+pyarrow==15.0.0
+psutil==7.2.2
+scikit-learn==1.3.2
+threadpoolctl
+ctxcore==0.2.0
+pyscenic==0.12.1
+arboreto==0.1.6
+dask==2023.4.1
+distributed==2023.4.1
+numba==0.59.0
+llvmlite==0.42.0
+setuptools==75.8.2

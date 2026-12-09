@@ -1,0 +1,28 @@
+{
+ "about": "Two inputs ZIPs: unzip both beside this folder; they create rustscenic-rerun-exact-inputs/.",
+ "files": {
+  "atlas/input.json": "463f2c5b61a531b39fe76b73c7eb38bd254f9e75da3686a0c616cfa656c43d40",
+  "atlas/rna.h5": "8b49aa44016b8e0ad35a92b7c22809026c806f33c199b41f874471af349ec1f8",
+  "atlas/tfs.txt": "83328d1aa15fe7a623b1e220fc70fe5d01c86b0081f7012f29f8cf9086b23113",
+  "db/mm10_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather": "8fc014f1879355a5e94b155f8b55511e3b47842cceed9d3e17235f60afb85ebc",
+  "fullpanel/input.json": "0792eabfde2aed69bf549095e4d4f4eca1253ac963fac59deed70841e4380e09",
+  "fullpanel/rna.h5": "5b21a1da3f388053588247c39dd820cd3b7c34fa1142401111889e5f9582b54a",
+  "fullpanel/tfs.txt": "df8c9dd4663caa47c16b174803333fb7e39175acce8329a1c83e5b776e4ccf75",
+  "motifs/mouse-gene-annotations.tbl": "bea14507a93e2b57167ae9885e2466a5576a59358933ef0b1cc96a68c2b0d995",
+  "motifs/mouse-gene.feather": "5653d0d7d99458154228258c8ae15b45e1d026b353c6a84edc4314a4c2972e64",
+  "motifs/mouse-gene.json": "480a0fbeea7af3e9acfb4d86716ef77deb316f698075525ecf6cfe5f6233ae8b"
+ },
+ "sources": {
+  "atlas": "laptop rebuild of 19 November of the 3,000-gene atlas panel (same bytes as inputs part 3 of the 29 November package)",
+  "motifs": "projection of the public mouse database to the 3,000 panel genes, and its motif annotations (same bytes as the earlier benchmark)",
+  "fullpanel": "prepare/fullpanel.py, run on the laptop on 6 December 2026 from the public 10x source",
+  "db": "public cisTarget gene database, unchanged"
+ },
+ "database": {
+  "path": "db/mm10_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather",
+  "name": "mm10_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather",
+  "bytes": 237172098,
+  "sha256": "8fc014f1879355a5e94b155f8b55511e3b47842cceed9d3e17235f60afb85ebc",
+  "url": "https://resources.aertslab.org/cistarget/databases/mus_musculus/mm10/refseq_r80/mc_v10_clust/gene_based/mm10_10kbp_up_10kbp_down_full_tx_v10_clust.genes_vs_motifs.rankings.feather"
+ }
+}

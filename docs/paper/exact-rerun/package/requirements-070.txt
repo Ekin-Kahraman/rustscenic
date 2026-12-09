@@ -1,0 +1,2 @@
+# The only package installed for these jobs: the published PyPI wheel, hash-pinned, installed offline.
+rustscenic==0.7.0 --hash=sha256:2ae7f5bbd2e92e664100d5a375e33da4b8f938bcfac6f6edf4fb8a2204096eb8

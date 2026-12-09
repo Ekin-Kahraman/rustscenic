@@ -1,0 +1,35 @@
+RustScenic exact-binning reruns (December 2026)
+
+What it does
+  Reruns the paper's benchmarks with the released RustScenic 0.7.0 (exact binning) only, after Kuan's review:
+  1. samenode  RustScenic 0.7.0 through its public pipeline.run and pySCENIC 0.12.1 in the same LSF job on the same node,
+               on the 3,000-gene mouse brain atlas panel at 20,000, 100,000, 500,000 and 1,306,127 cells, three seeds.
+  2. fullpanel the same two tools on 100,000 cells with every gene that passes the SCENIC protocol filter (9,612) and
+               every SCENIC mouse TF among them (913), two seeds.
+  3. budget    RustScenic tree budgets (25 to 1,000 trees) against the current and original stopping rules,
+               20,000 and 100,000 cells, three seeds.
+
+Files
+  This ZIP, and two inputs ZIPs (part 1: atlas matrix and motif files; part 2: full-panel matrix and the public
+  mouse cisTarget database).
+
+Steps (Minerva login node)
+  1. Put the three ZIPs in one scratch folder with at least 70 GiB free and unzip all three there.
+     This creates rustscenic-rerun-exact/ and rustscenic-rerun-exact-inputs/ side by side.
+  2. cd rustscenic-rerun-exact
+     bash start.sh acc_DiseaseGeneCell
+
+  start.sh checks the package and every input against its SHA-256, builds a Python environment under work/env from
+  PyPI (a few minutes; needs internet), runs a short load test on 300 cells, then submits 20 jobs and a collector.
+  Nothing is submitted if any check fails.
+
+What to send back
+  work/SEND_BACK.tar.gz and work/SEND_BACK.sha256 (or the numbered parts and SEND_BACK.parts.json if it is over
+  850 MB), even if some jobs fail.
+
+If something goes wrong
+  - Before submission: send back the printed lines and any of work/INPUT-CHECK.json, work/preflight.json,
+    work/environment-build.log.
+  - After jobs end with failures: bash retry.sh acc_DiseaseGeneCell reruns only unfinished arms.
+  - If the collector job was not accepted: bash collect.sh after all jobs have ended.
+  - To leave out a family: RERUN_SKIP_FAMILIES=fullpanel bash start.sh acc_DiseaseGeneCell

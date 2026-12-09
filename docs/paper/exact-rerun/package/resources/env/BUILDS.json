@@ -1,0 +1,28 @@
+{
+ "python": {
+  "linux-x86_64": {
+   "file": "cpython-3.11.8+20240224-x86_64-unknown-linux-gnu-install_only.tar.gz",
+   "sha256": "94e13d0e5ad417035b80580f3e893a72e094b0900d5d64e7e34ab08e95439987",
+   "source": "https://github.com/astral-sh/python-build-standalone/releases/tag/20240224 (SHA256SUMS of that release)"
+  },
+  "macos-aarch64": {
+   "file": "cpython-3.11.8+20240224-aarch64-apple-darwin-install_only.tar.gz",
+   "sha256": "389a51139f5abe071a0d70091ca5df3e7a3dfcfcbe3e0ba6ad85fb4c5638421e",
+   "source": "same release; used only by the local smoke test, not bundled"
+  }
+ },
+ "uv": {
+  "linux-x86_64": {
+   "file": "uv-x86_64-unknown-linux-musl.tar.gz",
+   "binary": "uv-x86_64-unknown-linux-musl/uv",
+   "sha256": "64ddb5f1087649e3f75aa50d139aa4f36ddde728a5295a141e0fa9697bfb7b0f",
+   "source": "https://github.com/astral-sh/uv/releases/tag/0.11.7 (published .sha256)"
+  },
+  "macos-aarch64": {
+   "file": "uv-aarch64-apple-darwin.tar.gz",
+   "binary": "uv-aarch64-apple-darwin/uv",
+   "sha256": "66e37d91f839e12481d7b932a1eccbfe732560f42c1cfb89faddfa2454534ba8",
+   "source": "same release; used only by the local smoke test, not bundled"
+  }
+ }
+}

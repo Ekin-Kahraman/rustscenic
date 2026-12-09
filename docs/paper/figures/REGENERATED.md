@@ -60,3 +60,23 @@ e4cdb016835e531c8b780686dc295db17ff2849eb38c24d795bff0de373b1e43  figures/03-rna
 8d2afd3cdb1f4a49cc2a804a25d2464f763e55192c446442b39eff8846c411a0  figures/03-rna-reference-recovery.svg
 37e0a9c4a8e81bbb9582bd1d61a5331e1392a0bb8a961c2119b83e9d051b9556  rerun-070/figures/stopping-rule.png
 ```
+
+## Figures 04 to 07 (7 December 2026)
+
+Drawn by `exact-rerun/scripts/make_figures.py` from `exact-rerun/data` only (main-text Figures 1, 2, 3 and 5 of
+the compact manuscript; `03-rna-reference-recovery` is main-text Figure 4). SHA-256:
+
+```
+d7fba5654a8875ea6fb2ccf5c941d656066cef28c2707390a94309d4ab6e253e  figures/04-fidelity-agreement.pdf
+18ca1195b3846de0303f562735315b29bbc3b4ec3ec10763e8f5b743c86ad0bf  figures/04-fidelity-agreement.png
+5f1f0645995020a39d6fe5d7902dce7a78974bd54c0c337ce971eb8c8221a6d5  figures/04-fidelity-agreement.svg
+d3aff3d0996548396fd9eb4ba5f95b33f43070054866311ae4f44a91a5e27a62  figures/05-same-node.pdf
+f83392038cbf94d13c3ca70612b4142f7d5b022329d648e1365e2ae05d940193  figures/05-same-node.png
+fa7ca11bee6a7abe95d96449cad72214698fe928df3c7a31e4eaaaf332cccccb  figures/05-same-node.svg
+5726511031982a839d7ef5076990bedf040f39abe06b07b16acd4ac33635c47e  figures/06-stopping-budget.pdf
+4a96e391e6311311b84bb040cd9e463c7c6091b7f00583d30972b62f3944033e  figures/06-stopping-budget.png
+d0dec6d46aebaac058453e737c12160acdd9e66cdea457d244f4b86c769d5c19  figures/06-stopping-budget.svg
+f5649c282713824310a5a57b9dd2ea0c30ef2db49d9919568f614a0134d0a1d2  figures/07-regulon-biology.pdf
+68be56c7c66446cf78f4d36a683d8a218538cdaa0702df3a1d42705f1188a1f5  figures/07-regulon-biology.png
+2c2d253c0e402134f0e824bc9f04380f2c4895c1869bf0d15b0fa494b64cd817  figures/07-regulon-biology.svg
+```
