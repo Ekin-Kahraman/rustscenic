@@ -12,7 +12,10 @@
 
 <p align="center">
   <strong>Built to be the simplest, fastest way to run regulatory-network analysis.</strong>
-  <br><br>
+</p>
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/a290c1bb-2fe8-43e5-a901-905948fffd43"><strong>▶︎ Watch the 90-second walkthrough</strong></a>
 </p>
 
 <p align="center">
@@ -48,7 +51,6 @@
   <a href="https://ekin-kahraman.github.io/rustscenic/">Documentation</a> ·
   <a href="https://github.com/Ekin-Kahraman/rustscenic/blob/v0.7.0/site_docs/benchmarks.md">Benchmarks</a> ·
   <a href="https://github.com/Ekin-Kahraman/rustscenic/blob/v0.7.0/site_docs/validation.md">Validation</a> ·
-  <a href="https://github.com/user-attachments/assets/a290c1bb-2fe8-43e5-a901-905948fffd43">Watch the 90-second walkthrough</a> ·
   <a href="https://ekin-kahraman.github.io/rustscenic/demo/endothelial/">Try the example</a> ·
   <a href="https://doi.org/10.5281/zenodo.23548341">Download the dataset</a> ·
   <a href="https://doi.org/10.5281/zenodo.20246040">Cite the software</a>
