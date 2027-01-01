@@ -48,6 +48,7 @@
 <p align="center">
   <a href="#get-started">Install</a> ·
   <a href="https://ekin-kahraman.github.io/rustscenic/">Documentation</a> ·
+  <a href="https://doi.org/10.64898/2026.12.19.775521">bioRxiv preprint</a> ·
   <a href="https://github.com/Ekin-Kahraman/rustscenic/blob/main/site_docs/benchmarks.md">Benchmarks</a> ·
   <a href="site_docs/validation.md">Validation</a> ·
   <a href="https://ekin-kahraman.github.io/rustscenic/demo/endothelial/">Try the example</a> ·
@@ -471,8 +472,17 @@ without rerunning the analysis.**
 
 ## Citation and contribution
 
-Cite the exact [RustScenic release](https://doi.org/10.5281/zenodo.20246040)
-used; GitHub citation metadata is in [CITATION.cff](CITATION.cff).
+Please cite the preprint and the exact [RustScenic release](https://doi.org/10.5281/zenodo.20246040)
+you used. See [CITATION.cff](CITATION.cff) for the software metadata.
+
+> Ekin Kahraman, Longtao Huangfu and Kuan-lin Huang.
+> RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update
+> silently truncates GRNBoost2 training. *bioRxiv* preprint, 31 December 2026.
+> [doi:10.64898/2026.12.19.775521](https://doi.org/10.64898/2026.12.19.775521)
+
+The paper benchmarks [RustScenic v0.7.0](https://doi.org/10.5281/zenodo.24382787).
+If you reuse the [benchmark data and analysis outputs](https://doi.org/10.5281/zenodo.25430231),
+please cite that archive too.
 
 When using the CELLxGENE-derived networks, also cite the
 [dataset](https://doi.org/10.5281/zenodo.23548341), CELLxGENE and the contributing

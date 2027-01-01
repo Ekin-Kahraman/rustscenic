@@ -28,6 +28,14 @@
   ],
   "license": "Apache-2.0",
   "access_right": "open",
+  "related_identifiers": [
+    {
+      "scheme": "doi",
+      "identifier": "10.64898/2026.12.19.775521",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-preprint"
+    }
+  ],
   "keywords": [
     "single-cell genomics",
     "gene regulatory networks",
