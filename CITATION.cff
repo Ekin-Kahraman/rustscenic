@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use rustscenic in published work, software, benchmarks, or reports, please cite this repository or the exact release you used."
+message: "Please cite the RustScenic preprint and the exact software release you used."
 title: "rustscenic: a Rust and Python implementation of SCENIC-style regulatory-network analysis"
 type: software
 authors:
@@ -31,3 +31,21 @@ keywords:
   - Rust
   - Python
 date-released: "2026-11-19"
+preferred-citation:
+  type: article
+  title: >-
+    RustScenic accelerates atlas-scale SCENIC and shows how a scikit-learn update
+    silently truncates GRNBoost2 training
+  authors:
+    - family-names: Kahraman
+      given-names: Ekin
+    - family-names: Huangfu
+      given-names: Longtao
+    - family-names: Huang
+      given-names: Kuan-lin
+  journal: bioRxiv
+  status: preprint
+  year: 2026
+  month: 12
+  date-published: "2026-12-31"
+  doi: 10.64898/2026.12.19.775521
